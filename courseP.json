@@ -1,0 +1,174 @@
+[
+    {
+        "id": "27",
+        "order": 0,
+        "children": [
+            {
+                "id": "40",
+                "order": 0,
+                "children": [
+                    {
+                        "id": "41",
+                        "order": 0,
+                        "children": [],
+                        "learning_activity": {
+                            "id": 41,
+                            "parent_id": 40,
+                            "name": "Constructores en C#",
+                            "path": "27|40|41",
+                            "uri": "/activity/7330df52-8b90-11e7-9241-3401663b8331",
+                            "root_id": 27,
+                            "pre_condition_rule": "",
+                            "choice_exit": true,
+                            "attempt_limit": 100,
+                            "available_from": null,
+                            "available_until": null,
+                            "is_container": false,
+                            "is_visible": true,
+                            "order_in_container": 0,
+                            "rules": "",
+                            "rollup_rule": "completed IF All completed",
+                            "rollup_progress": true
+                        }
+                    },
+                    {
+                        "id": "42",
+                        "order": 1,
+                        "children": [],
+                        "learning_activity": {
+                            "id": 42,
+                            "parent_id": 40,
+                            "name": "IMDB Ejercicio 1",
+                            "path": "27|40|42",
+                            "uri": "/program/f0350c5a-f324-11ec-b939-0242ac122003",
+                            "root_id": 27,
+                            "pre_condition_rule": "",
+                            "choice_exit": true,
+                            "attempt_limit": 100,
+                            "available_from": null,
+                            "available_until": null,
+                            "is_container": false,
+                            "is_visible": true,
+                            "order_in_container": 1,
+                            "rules": "",
+                            "rollup_rule": "completed IF All completed",
+                            "rollup_progress": true
+                        }
+                    }
+                ],
+                "learning_activity": {
+                    "id": 40,
+                    "parent_id": 27,
+                    "name": "Inicio",
+                    "path": "27|40",
+                    "uri": "/activity/new-7c624d1d-77b8-4db2-b0c8-37d22f7e8198",
+                    "root_id": 27,
+                    "pre_condition_rule": "",
+                    "choice_exit": false,
+                    "attempt_limit": 100,
+                    "available_from": null,
+                    "available_until": null,
+                    "is_container": true,
+                    "is_visible": true,
+                    "order_in_container": 0,
+                    "rules": "",
+                    "rollup_rule": "completed IF All completed",
+                    "rollup_progress": true
+                }
+            },
+            {
+                "id": "43",
+                "order": 1,
+                "children": [
+                    {
+                        "id": "44",
+                        "order": 0,
+                        "children": [],
+                        "learning_activity": {
+                            "id": 44,
+                            "parent_id": 43,
+                            "name": "Completa el programa",
+                            "path": "27|43|44",
+                            "uri": "/program/e0350c5a-f324-11ec-b939-0242ac120033",
+                            "root_id": 27,
+                            "pre_condition_rule": "",
+                            "choice_exit": true,
+                            "attempt_limit": 100,
+                            "available_from": null,
+                            "available_until": null,
+                            "is_container": false,
+                            "is_visible": true,
+                            "order_in_container": 0,
+                            "rules": "",
+                            "rollup_rule": "completed IF All completed",
+                            "rollup_progress": true
+                        }
+                    },
+                    {
+                        "id": "45",
+                        "order": 1,
+                        "children": [],
+                        "learning_activity": {
+                            "id": 45,
+                            "parent_id": 43,
+                            "name": "Completa el programa",
+                            "path": "27|43|45",
+                            "uri": "/quiz/db3d6a34-c1b5-11ed-afa1-0242ac120002",
+                            "root_id": 27,
+                            "pre_condition_rule": "",
+                            "choice_exit": true,
+                            "attempt_limit": 100,
+                            "available_from": null,
+                            "available_until": null,
+                            "is_container": false,
+                            "is_visible": true,
+                            "order_in_container": 1,
+                            "rules": "",
+                            "rollup_rule": "completed IF All completed",
+                            "rollup_progress": true
+                        }
+                    }
+                ],
+                "learning_activity": {
+                    "id": 43,
+                    "parent_id": 27,
+                    "name": "Contenido",
+                    "path": "27|43",
+                    "uri": "/activity/new-a094d8f5-6c08-4efb-aaf9-0544dc02bb8f",
+                    "root_id": 27,
+                    "pre_condition_rule": "if self.get_attr('/activity/new-7c624d1d-77b8-4db2-b0c8-37d22f7e8198','progress_status') == 'incomplete':\n    activity['pre_condition'] = 'disabled'\nelse:\n    activity['pre_condition'] = 'enabled'",
+                    "choice_exit": false,
+                    "attempt_limit": 100,
+                    "available_from": null,
+                    "available_until": null,
+                    "is_container": true,
+                    "is_visible": true,
+                    "order_in_container": 1,
+                    "rules": "{\"id\":\"19\",\"conditions\":[{\"id\":\"xr7sc\",\"uri\":\"/activity/new-7c624d1d-77b8-4db2-b0c8-37d22f7e8198\",\"act_name\":\"Inicio\",\"option\":\"progress_status\",\"option_txt\":\"progreso\",\"operator\":\"==\",\"operator_txt\":\"igual a\",\"value\":\"incomplete\",\"activity\":\"true\"}],\"applyto\":\"21\",\"operator\":\"and\",\"precondition\":\"disabled\",\"else\":\"enabled\"}",
+                    "rollup_rule": "completed IF All completed",
+                    "rollup_progress": true
+                }
+            }
+        ],
+        "learning_activity": {
+            "id": 27,
+            "parent_id": null,
+            "name": "Clases en C#",
+            "path": "27",
+            "uri": "/activity/clases-csharp",
+            "root_id": null,
+            "pre_condition_rule": "",
+            "choice_exit": true,
+            "attempt_limit": 100,
+            "available_from": null,
+            "available_until": null,
+            "is_container": true,
+            "is_visible": true,
+            "order_in_container": 0,
+            "rules": "",
+            "rollup_rule": "completed IF All completed",
+            "rollup_progress": true
+        },
+        "rules": []
+    }
+]

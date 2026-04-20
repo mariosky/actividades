@@ -4,6 +4,7 @@ import glob
 import markdown
 
 activity_types = {'activity': ['content'],
+                  'video': ['content'],
                   'program': ['unit_test', 'initial_code',
                               'instructions', 'reg_exp'],
                   'quiz': ['content']
@@ -38,8 +39,8 @@ if __name__ == "__main__":
     import argparse
     description = "Programa para generar el archivo json de una actividad a partir de archivos de markdown, yaml y html."
     parser = argparse.ArgumentParser(description=description)
-    parser.add_argument('activity_type', choices=['activity', 'program', 'quiz'],
-                        help="se debe especificar como primer argumento el tipo de actividad, opciones: activity, program, quiz")
+    parser.add_argument('activity_type', choices=['activity', 'video', 'program', 'quiz'],
+                        help="se debe especificar como primer argumento el tipo de actividad, opciones: activity, video, program, quiz")
     parser.add_argument('path', type=str, help='se debe especificar el directorio donde se encuentran los archivos de la actividad') 
     args = parser.parse_args()
 

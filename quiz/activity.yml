@@ -15,8 +15,10 @@ title: Completa el programa
 type: quiz
 lang: csharp
 external_url: https://sfo2.digitaloceanspaces.com/evo/uno/autores/mario.jpg
+satisfied_at_least: 3
 questions: 
   - question: En C#, ¿Cúal es la diferencia entre un campo y una propiedad?
+    id: 1
     options: 
       - La propiedad nos permite modificar y leer campos privados.
       - Un campo puede debe ser público y las propiedades son siempre privadas.
@@ -27,8 +29,8 @@ questions:
     hints: 
     answer_text: 
       - La propiedad utiliza a los campos
-    id: 1
-  - question: Ésta es una sección que encontramos en una propiedad
+  - question: Ésta es una sección que encontramos en una propiedades
+    id: 3
     options: 
       - get
       - value
@@ -39,8 +41,8 @@ questions:
     hints: 
     answer_text: 
       - get y set
-    id: 2
   - question: ¿Cómo se le llama a la variable que tiene el valor que recibe un propiedad que será set?
+    id: 2
     options: 
     answer: value 
     type: str
