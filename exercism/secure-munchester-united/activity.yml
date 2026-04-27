@@ -1,0 +1,38 @@
+_id: /program/08c84f30-383a-4c68-a814-9c1fb26bb0fc
+uri: /program/08c84f30-383a-4c68-a814-9c1fb26bb0fc
+title: Asegura al Munchester United
+description: Aprende sobre conversión de tipos al crear pases de seguridad.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - exercism
+  - concept
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: secure-munchester-united
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

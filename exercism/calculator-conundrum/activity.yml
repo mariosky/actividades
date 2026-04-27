@@ -1,0 +1,43 @@
+_id: /program/7f02baa1-0c91-492a-becd-2590fe61846b
+uri: /program/7f02baa1-0c91-492a-becd-2590fe61846b
+title: Dilema de calculadora
+description: Aprende sobre manejo de errores mientras trabajas en una calculadora sencilla.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - exceptions
+  - error-handling
+  - calculadora
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: archrisV
+contributors:
+  -
+    name: archrisV
+    role: source-author
+  -
+    name: valentin-p
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: sanderploegsma
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: calculator-conundrum
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - valentin-p
+  - yzAlvin
+  - sanderploegsma

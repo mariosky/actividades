@@ -1,0 +1,39 @@
+_id: /program/48eb1159-0482-4f90-9aad-3d4d8e64893d
+uri: /program/48eb1159-0482-4f90-9aad-3d4d8e64893d
+title: Limpieza de control remoto
+description: Aprende sobre tipos anidados mientras refactorizas una clase de auto.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - nested-types
+  - interfaces
+  - refactoring
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: remote-control-cleanup
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

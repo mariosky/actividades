@@ -1,0 +1,6 @@
+Ejemplo de ejecución de conceptos:
+
+python3 extract_exercism_concept_folder.py annalyns-infiltration --output-root ~/actividades/exercism/  --force
+python3 create_json.py program ./exercism/annalyns-infiltration/ --profile exercise_concept
+
+

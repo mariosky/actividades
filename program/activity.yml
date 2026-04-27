@@ -2,10 +2,9 @@ _id: /program/e0350c5a-f324-11ec-b939-0242ac120033
 uri: /program/e0350c5a-f324-11ec-b939-0242ac120033
 publisher: 
 level: principiante
-rights: Attribution-ShareAlike 4.0 International
+license: Attribution-ShareAlike 4.0 International
 description: Escribe el constructor de la clase Producto 
 icon: coffee
-author: mariosky@gmail.com
 tags: 
   - completa
   - csharp
@@ -14,4 +13,30 @@ title: Completa el programa
 type: prog
 lang: csharp
 external_url: https://sfo2.digitaloceanspaces.com/evo/uno/autores/mario.jpg
+author:
+    name: "Mario García Valdez"
+    role: "human-editor"
 
+contributors:
+    - name: "GPT-5.4"
+      role: "ai-assistant"
+      provider: "OpenAI"
+      model: "gpt-5.4"
+      version: null
+
+ai_generation:
+    used: true
+    mode: "draft-assisted"
+    generated_parts:
+      - "initial_explanation"
+      - "quiz_questions"
+    human_reviewed: true
+    reviewed_by: "Mario García Valdez"
+    review_date: "2026-04-23"
+    prompt_summary: "Generar una actividad introductoria sobre listas en
+  Python."
+    source_material:
+      - "Material propio del curso"
+    notes: "El contenido fue revisado y ajustado manualmente."
+
+license: "CC BY-SA 4.0"

@@ -1,0 +1,35 @@
+_id: /program/5d275a16-f5a7-4273-93d6-36335d1107ca
+uri: /program/5d275a16-f5a7-4273-93d6-36335d1107ca
+title: La infiltración de Annalyn
+description: Practica valores booleanos mientras ayudas a Annalyn a rescatar a su mejor amiga.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - booleanos
+  - lógica
+  - condiciones
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: annalyns-infiltration
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - yzAlvin

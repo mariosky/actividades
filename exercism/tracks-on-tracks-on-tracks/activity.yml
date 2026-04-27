@@ -1,0 +1,42 @@
+_id: /program/66e78cba-c85d-49d6-b566-61436ca27b05
+uri: /program/66e78cba-c85d-49d6-b566-61436ca27b05
+title: Listas sobre listas sobre listas
+description: Aprende sobre listas mientras llevas registro de lenguajes de programación que quieres aprender.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - exercism
+  - concept
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: sanderploegsma
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: tracks-on-tracks-on-tracks
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin
+  - sanderploegsma

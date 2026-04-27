@@ -1,0 +1,39 @@
+_id: /program/716aafbe-78df-43eb-abcd-a57a578e8efc
+uri: /program/716aafbe-78df-43eb-abcd-a57a578e8efc
+title: ORM de una sola vez
+description: Aprende sobre el bloque using mientras implementas un sistema ORM.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - using
+  - resource-lifetime
+  - orm
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: orm-in-one-go
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

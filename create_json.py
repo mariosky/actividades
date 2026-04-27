@@ -1,50 +1,95 @@
-import yaml
-import json
+import argparse
 import glob
-import markdown
+import json
+from pathlib import Path
 
-activity_types = {'activity': ['content'],
-                  'video': ['content'],
-                  'program': ['unit_test', 'initial_code',
-                              'instructions', 'reg_exp'],
-                  'quiz': ['content']
-                  }
+import markdown
+import yaml
+
+activity_types = {
+    'activity': ['content'],
+    'video': ['content'],
+    'program': ['unit_test', 'initial_code', 'instructions', 'reg_exp'],
+    'quiz': ['content'],
+}
 
 markdown_files = ['content', 'instructions']
 
+concatenate_profiles = {
+    'exercise_concept': {
+        'instructions': ['introduction', 'instructions', 'hints'],
+    },
+}
 
-def to_json(activity_type, path):
-    activity = {}
-    with open('{path}activity.yml'.format(path=path)) as yaml_file:
+
+def render_value(file_key, raw_text):
+    if file_key in markdown_files:
+        return markdown.markdown(
+            raw_text,
+            extensions=['pymdownx.superfences', 'tables', 'footnotes'],
+        )
+    return raw_text
+
+
+def read_first_matching(path, file_key):
+    files = glob.glob(f'{path}{file_key}*')
+    if not files:
+        return None
+
+    with open(files[0], encoding='utf-8') as source_file:
+        return source_file.read()
+
+
+def to_json(activity_type, path, profile=None):
+    with open(f'{path}activity.yml', encoding='utf-8') as yaml_file:
         activity = yaml.safe_load(yaml_file)
 
-    for file in activity_types[activity_type]:
-        files = glob.glob('{path}{file}*'.format(path=path, file=file))
-        print(files)
-        for f in files:
-            with open(f) as md_file:
-                activity_md = md_file.read()
-                if file in markdown_files:
-                    activity_md = markdown.markdown(activity_md,
-                                                    extensions=['pymdownx.superfences',
-                                                                'tables',
-                                                                'footnotes'])
-                activity[file] = activity_md
+    concatenate = concatenate_profiles.get(profile, {})
+    concatenated_targets = set(concatenate)
+
+    for file_key in activity_types[activity_type]:
+        if file_key in concatenated_targets:
+            parts = []
+            for source_key in concatenate[file_key]:
+                raw_value = read_first_matching(path, source_key)
+                if raw_value:
+                    parts.append(raw_value.strip())
+            if parts:
+                activity[file_key] = render_value(file_key, '\n\n'.join(parts))
+            continue
+
+        raw_value = read_first_matching(path, file_key)
+        if raw_value is None:
+            continue
+        activity[file_key] = render_value(file_key, raw_value)
 
     json_activity = json.dumps(activity)
     return json_activity
 
 
 if __name__ == "__main__":
-    import argparse
     description = "Programa para generar el archivo json de una actividad a partir de archivos de markdown, yaml y html."
     parser = argparse.ArgumentParser(description=description)
-    parser.add_argument('activity_type', choices=['activity', 'video', 'program', 'quiz'],
-                        help="se debe especificar como primer argumento el tipo de actividad, opciones: activity, video, program, quiz")
-    parser.add_argument('path', type=str, help='se debe especificar el directorio donde se encuentran los archivos de la actividad') 
+    parser.add_argument(
+        'activity_type',
+        choices=['activity', 'video', 'program', 'quiz'],
+        help='se debe especificar como primer argumento el tipo de actividad, opciones: activity, video, program, quiz',
+    )
+    parser.add_argument(
+        'path',
+        type=str,
+        help='se debe especificar el directorio donde se encuentran los archivos de la actividad',
+    )
+    parser.add_argument(
+        '--profile',
+        choices=sorted(concatenate_profiles),
+        default=None,
+        help='perfil opcional de concatenacion de archivos fuente antes de generar el JSON',
+    )
     args = parser.parse_args()
 
-    json_object = to_json(args.activity_type, args.path)
-    file_name = args.path[:-1] + '.json'
-    with open(file_name, "w") as outfile:
+    normalized_path = args.path if args.path.endswith('/') else f'{args.path}/'
+    json_object = to_json(args.activity_type, normalized_path, profile=args.profile)
+    file_name = str(Path(normalized_path).resolve()) + '.json'
+    with open(file_name, 'w', encoding='utf-8') as outfile:
         outfile.write(json_object)

@@ -1,0 +1,38 @@
+_id: /program/ac5bdcf8-b441-4ae6-8e1b-cfeb98d5b12c
+uri: /program/ac5bdcf8-b441-4ae6-8e1b-cfeb98d5b12c
+title: Competencia de control remoto
+description: Aprende sobre interfaces al trabajar con autos.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - exercism
+  - concept
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: "senal, mikedamay"
+contributors:
+  -
+    name: "senal, mikedamay"
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: remote-control-competition
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

@@ -1,0 +1,168 @@
+public class WeatherStation
+{
+    private Reading reading;
+    private List<DateTime> recordDates = new List<DateTime>();
+    private List<decimal> temperatures = new List<decimal>();
+
+    public void AcceptReading(Reading reading)
+    {
+        this.reading = reading;
+        recordDates.Add(DateTime.Now);
+        temperatures.Add(reading.Temperature);
+    }
+
+    public void ClearAll()
+    {
+        reading = new Reading();
+        recordDates.Clear();
+        temperatures.Clear();
+    }
+
+    public decimal LatestTemperature
+    {
+        get
+        {
+            return reading.Temperature;
+        }
+    }
+
+    public decimal LatestPressure
+    {
+        get
+        {
+            return reading.Pressure;
+        }
+    }
+
+    public decimal LatestRainfall
+    {
+        get
+        {
+            return reading.Rainfall;
+        }
+    }
+
+    public bool HasHistory
+    {
+        get
+        {
+            if (recordDates.Count > 1)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+    }
+
+    public Outlook ShortTermOutlook
+    {
+        get
+        {
+            if (reading.Equals(new Reading()))
+            {
+                throw new ArgumentException();
+            }
+            else
+            {
+                if (reading.Pressure < 10m && reading.Temperature < 30m)
+                {
+                    return Outlook.Cool;
+                }
+                else if (reading.Temperature > 50)
+                {
+                    return Outlook.Good;
+                }
+                else
+                {
+                    return Outlook.Warm;
+                }
+            }
+        }
+    }
+
+    public Outlook LongTermOutlook
+    {
+        get
+        {
+            if (reading.WindDirection == WindDirection.Southerly
+                || reading.WindDirection == WindDirection.Easterly
+                && reading.Temperature > 20)
+            {
+                return Outlook.Good;
+            }
+            if (reading.WindDirection == WindDirection.Northerly)
+            {
+                return Outlook.Cool;
+            }
+            if (reading.WindDirection == WindDirection.Easterly
+                && reading.Temperature <= 20)
+            {
+                return Outlook.Warm;
+            }
+            if (reading.WindDirection == WindDirection.Westerly)
+            {
+                return Outlook.Rainy;
+            }
+            throw new ArgumentException();
+        }
+    }
+
+    public State RunSelfTest()
+    {
+        if (reading.Equals(new Reading()))
+        {
+            return State.Bad;
+        }
+        else
+        {
+            return State.Good;
+        }
+    }
+}
+
+/*** Por favor no modifiques esta estructura ***/
+public struct Reading
+{
+    public decimal Temperature { get; }
+    public decimal Pressure { get; }
+    public decimal Rainfall { get; }
+    public WindDirection WindDirection { get; }
+
+    public Reading(decimal temperature, decimal pressure,
+        decimal rainfall, WindDirection windDirection)
+    {
+        Temperature = temperature;
+        Pressure = pressure;
+        Rainfall = rainfall;
+        WindDirection = windDirection;
+    }
+}
+
+/*** Por favor no modifiques este enum ***/
+public enum State
+{
+    Good,
+    Bad
+}
+
+/*** Por favor no modifiques este enum ***/
+public enum Outlook
+{
+    Cool,
+    Rainy,
+    Warm,
+    Good
+}
+
+/*** Por favor no modifiques este enum ***/
+public enum WindDirection
+{
+    Unknown, // default
+    Northerly,
+    Easterly,
+    Southerly,
+    Westerly
+}

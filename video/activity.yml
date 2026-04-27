@@ -2,8 +2,8 @@ _id: /video/337ce730-3aab-11f1-a483-eba72d07dd46
 uri: /video/337ce730-3aab-11f1-a483-eba72d07dd46
 publisher: 
 level: principiante
-rights: Licencia estándar de YouTube
-rights_url: 
+license: Licencia estándar de YouTube
+license_url: 
 description: "En este video aprenderás todo sobre los constructores en C#: qué son, por qué son importantes y cómo usarlos para inicializar objetos con valores específicos. Te mostraré cómo crear constructores con parámetros, cómo usar la palabra clave this para asignar valores a las propiedades del objeto y cómo llamar al constructor al crear una nueva instancia de la clase. Aprenderás a través de ejemplos prácticos, como crear objetos \"Carro\" con marca, modelo, año y color. \n\nLo que Aprenderás:\n• Aprende a asignar valores iniciales a las propiedades de tus objetos al crearlos.\n• Crea constructores que acepten diferentes valores para personalizar tus objetos.\n• Utiliza la palabra clave this para referirte a las propiedades del objeto dentro del constructor.\n• Evita tener que asignar valores a las propiedades de tus objetos manualmente después de crearlos.\n• Define cómo se deben crear tus objetos y qué valores deben tener al principio"
 icon: youtube-play
 author: PrograLabs

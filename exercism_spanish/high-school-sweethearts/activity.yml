@@ -1,0 +1,39 @@
+_id: /program/6b53132d-c8c7-46bd-abc6-69178a8aed2b
+uri: /program/6b53132d-c8c7-46bd-abc6-69178a8aed2b
+title: Amor de preparatoria
+description: Aprende sobre formateo de cadenas mientras ayudas a una pareja de preparatoria a expresar su amor en redes sociales.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - string-formatting
+  - interpolation
+  - culture
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: high-school-sweethearts
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

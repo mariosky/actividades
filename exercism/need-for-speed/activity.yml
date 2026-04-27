@@ -1,0 +1,35 @@
+_id: /program/8a3c3a55-06a4-4d30-bb24-78ebf3e6ac12
+uri: /program/8a3c3a55-06a4-4d30-bb24-78ebf3e6ac12
+title: Need for Speed
+description: Aprende sobre clases mientras creas autos.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - classes
+  - constructors
+  - loops
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: need-for-speed
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - yzAlvin

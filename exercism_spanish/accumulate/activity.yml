@@ -1,0 +1,62 @@
+_id: /activity/program/2e5c2818-ad5f-4a32-95dc-869416f62e33
+uri: /activity/program/2e5c2818-ad5f-4a32-95dc-869416f62e33
+title: Accumulate
+description: "Implementa la operación `accumulate`, que recibe una colección y una operación para aplicar a cada elemento, y regresa una nueva colección con los resultados."
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - collections
+  - higher-order-functions
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: bressain
+contributors:
+  -
+    name: bressain
+    role: source-author
+  -
+    name: B1tF8er
+    role: upstream-contributor
+  -
+    name: balazsbotond
+    role: upstream-contributor
+  -
+    name: ChrisPritchard
+    role: upstream-contributor
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: j2jensen
+    role: upstream-contributor
+  -
+    name: jwood803
+    role: upstream-contributor
+  -
+    name: robkeim
+    role: upstream-contributor
+  -
+    name: wolf99
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: accumulate
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_exercise_url: "http://graysoftinc.com/"
+upstream_source: Conversation with James Edward Gray II
+upstream_contributors:
+  - B1tF8er
+  - balazsbotond
+  - ChrisPritchard
+  - ErikSchierboom
+  - j2jensen
+  - jwood803
+  - robkeim
+  - wolf99

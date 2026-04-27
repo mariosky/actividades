@@ -1,0 +1,39 @@
+_id: /program/f37cf17a-3ed7-46ae-bbde-206a700a3c91
+uri: /program/f37cf17a-3ed7-46ae-bbde-206a700a3c91
+title: Agenda de belleza
+description: Aprende sobre la clase DateTime mientras trabajas en un sistema de citas para un salón de belleza.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - datetime
+  - parsing
+  - fechas
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: valentin-p
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: booking-up-for-beauty
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - valentin-p
+  - yzAlvin

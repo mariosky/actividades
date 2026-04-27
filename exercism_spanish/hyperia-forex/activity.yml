@@ -1,0 +1,43 @@
+_id: /program/cb885824-91c7-41c5-922c-96836fc4f35f
+uri: /program/cb885824-91c7-41c5-922c-96836fc4f35f
+title: Hyperia Forex
+description: Aprende sobre sobrecarga de operadores mientras introduces una nueva moneda en un banco.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - operator-overloading
+  - equality
+  - currency
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: sanderploegsma
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: hyperia-forex
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin
+  - sanderploegsma

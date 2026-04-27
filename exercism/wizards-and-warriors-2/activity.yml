@@ -1,0 +1,34 @@
+_id: /program/bc8ad777-7f10-4fb6-9d5f-7c1aa9a7add7
+uri: /program/bc8ad777-7f10-4fb6-9d5f-7c1aa9a7add7
+title: Magos y guerreros 2
+description: Aprende sobre clases al extender un RPG.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - exercism
+  - concept
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: wizards-and-warriors-2
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - yzAlvin

@@ -1,0 +1,38 @@
+_id: /program/401f4cc5-bf18-48a2-aae9-00bb1a8cf476
+uri: /program/401f4cc5-bf18-48a2-aae9-00bb1a8cf476
+title: El clima en Deather
+description: Aprende sobre expresiones al mejorar código legado.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - exercism
+  - concept
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: the-weather-in-deather
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

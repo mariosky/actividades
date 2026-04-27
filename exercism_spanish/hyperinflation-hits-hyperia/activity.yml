@@ -1,0 +1,51 @@
+_id: /program/c56e1f65-49fe-4537-8964-7b1c3a15cff8
+uri: /program/c56e1f65-49fe-4537-8964-7b1c3a15cff8
+title: La hiperinflación golpea a Hyperia
+description: Aprende sobre desbordamiento aritmético mientras trabajas con hiperinflación.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - overflow
+  - checked
+  - inflación
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ihid
+    role: upstream-contributor
+  -
+    name: sleeplessbyte
+    role: upstream-contributor
+  -
+    name: saschamann
+    role: upstream-contributor
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: hyperinflation-hits-hyperia
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ihid
+  - sleeplessbyte
+  - saschamann
+  - ErikSchierboom
+  - yzAlvin

@@ -1,0 +1,35 @@
+_id: /program/34a353a9-969e-471c-a078-dfdd3c89bac9
+uri: /program/34a353a9-969e-471c-a078-dfdd3c89bac9
+title: La lasaña deliciosa de Lucian
+description: "Aprende lo básico de C# mientras sigues una receta de lasaña."
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - basics
+  - methods
+  - arithmetic
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: lucians-luscious-lasagna
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - yzAlvin

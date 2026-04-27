@@ -1,0 +1,35 @@
+_id: /program/bc63f680-11e9-4fc1-b45a-df0b7c46667f
+uri: /program/bc63f680-11e9-4fc1-b45a-df0b7c46667f
+title: Ensamblaje de autos
+description: Aprende sobre números mientras analizas la producción de una línea de ensamblaje.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - numbers
+  - if
+  - producción
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: cars-assemble
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - yzAlvin

@@ -1,0 +1,62 @@
+_id: /activity/program/520f9ec8-91ea-422e-b35d-17aad6079c74
+uri: /activity/program/520f9ec8-91ea-422e-b35d-17aad6079c74
+title: Acrónimo
+description: Convierte una frase larga en su acrónimo.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - strings
+  - parsing
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: ErikSchierboom
+contributors:
+  -
+    name: ErikSchierboom
+    role: source-author
+  -
+    name: bressain
+    role: upstream-contributor
+  -
+    name: j2jensen
+    role: upstream-contributor
+  -
+    name: jwood803
+    role: upstream-contributor
+  -
+    name: mattcbaker
+    role: upstream-contributor
+  -
+    name: robkeim
+    role: upstream-contributor
+  -
+    name: vgrigoriu
+    role: upstream-contributor
+  -
+    name: wolf99
+    role: upstream-contributor
+  -
+    name: yvincent
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: acronym
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_exercise_url: "https://github.com/monkbroc"
+upstream_source: Julien Vanier
+upstream_contributors:
+  - bressain
+  - j2jensen
+  - jwood803
+  - mattcbaker
+  - robkeim
+  - vgrigoriu
+  - wolf99
+  - yvincent

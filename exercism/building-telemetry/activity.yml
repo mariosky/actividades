@@ -1,0 +1,39 @@
+_id: /program/d4dd5ef1-a2ad-4146-8831-4f6204967c49
+uri: /program/d4dd5ef1-a2ad-4146-8831-4f6204967c49
+title: Construyendo telemetría
+description: Aprende sobre modificadores de parámetros mientras agregas telemetría a un auto.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - parameters
+  - ref
+  - out
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: mikedamay
+contributors:
+  -
+    name: mikedamay
+    role: source-author
+  -
+    name: ErikSchierboom
+    role: upstream-contributor
+  -
+    name: yzAlvin
+    role: upstream-contributor
+  -
+    name: "GPT-5.4"
+    role: ai-assistant
+    provider: OpenAI
+    model: gpt-5.4
+adaptation:
+  adapted_from: building-telemetry
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
+upstream_contributors:
+  - ErikSchierboom
+  - yzAlvin

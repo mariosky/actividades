@@ -1,0 +1,25 @@
+_id: /program/1e2c94ff-2c4c-472d-8de1-bf11bbccf4fa
+uri: /program/1e2c94ff-2c4c-472d-8de1-bf11bbccf4fa
+title: Análisis de logs
+description: Aprende sobre métodos de extensión mientras analizas logs.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - extension-methods
+  - strings
+  - logs
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: yzAlvin
+contributors:
+  -
+    name: yzAlvin
+    role: source-author
+adaptation:
+  adapted_from: log-analysis
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."

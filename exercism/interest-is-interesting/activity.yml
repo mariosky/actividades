@@ -1,0 +1,25 @@
+_id: /program/556ff9d3-f0be-4f0b-95ae-ccd3ccb949fa
+uri: /program/556ff9d3-f0be-4f0b-95ae-ccd3ccb949fa
+title: El interés es interesante
+description: Aprende sobre números de punto flotante mientras agregas intereses a cuentas de ahorro.
+type: prog
+lang: csharp
+level: principiante
+tags:
+  - csharp
+  - floating-point-numbers
+  - while
+  - ahorro
+exercise_kind: concept
+source: "Exercism C# Track"
+source_url: "https://github.com/exercism/csharp"
+license: MIT License
+author: "ErikSchierboom, yzAlvin, karanchadha10"
+contributors:
+  -
+    name: "ErikSchierboom, yzAlvin, karanchadha10"
+    role: source-author
+adaptation:
+  adapted_from: interest-is-interesting
+  track: concept
+  notes: "Adaptado al formato de Protoboard y traducido a español de México."
