@@ -1,0 +1,234 @@
+[
+  {
+    "id": "ruta-03-root",
+    "order": 0,
+    "learning_activity": {
+      "name": "Ruta 3: Rollup por Conteo/Porcentaje y Barrera",
+      "uri": "/activity/ruta-03-rollup-barrera",
+      "is_container": true,
+      "is_visible": true,
+      "order_in_container": 0,
+      "choice_exit": true,
+      "attempt_limit": 100,
+      "available_from": null,
+      "available_until": null,
+      "rules": "",
+      "rollup_rule": "completed IF All completed",
+      "rollup_progress": true
+    },
+    "children": [
+      {
+        "id": "r3-mod1",
+        "order": 0,
+        "learning_activity": {
+          "name": "Módulo 1: Serie IMDB (completa al menos 2 de 4)",
+          "uri": "/activity/ruta-03-mod-1-imdb",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 0,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "",
+          "rollup_rule": "completed IF AT LEAST 2 COUNT completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r3-m1-imdb1",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "IMDB Ejercicio 1",
+              "uri": "/program/f0350c5a-f324-11ec-b939-0242ac122003",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r3-m1-imdb2",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "IMDB Ejercicio 2",
+              "uri": "/program/f0350c5a-g324-11ec-b939-0242ac122003",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r3-m1-imdb3",
+            "order": 2,
+            "children": [],
+            "learning_activity": {
+              "name": "IMDB Ejercicio 3",
+              "uri": "/program/f0350c5a-g324-12ec-b939-0242ac122003",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 2,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r3-m1-imdb4",
+            "order": 3,
+            "children": [],
+            "learning_activity": {
+              "name": "IMDB Ejercicio 4",
+              "uri": "/program/r0350c5a-g324-11ec-b939-0242ac122003",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 3,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "r3-mod2",
+        "order": 1,
+        "learning_activity": {
+          "name": "Módulo 2: Colecciones (barrera stopForwardTraversal)",
+          "uri": "/activity/ruta-03-mod-2-barrera",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 1,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "{\"mode\":\"all\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/activity/ruta-03-mod-1-imdb\",\"field\":\"progress_status\",\"operator\":\"==\",\"value\":\"completed\"}],\"then\":\"enabled\",\"else\":\"stopForwardTraversal\"}",
+          "rollup_rule": "completed IF All completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r3-m2-acronym",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "Acrónimo",
+              "uri": "/program/520f9ec8-91ea-422e-b35d-17aad6079c74",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r3-m2-accumulate",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "Accumulate",
+              "uri": "/program/2e5c2818-ad5f-4a32-95dc-869416f62e33",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "r3-mod3",
+        "order": 2,
+        "learning_activity": {
+          "name": "Módulo 3: Cierre (50% completado)",
+          "uri": "/activity/ruta-03-mod-3-cierre",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 2,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "",
+          "rollup_rule": "completed IF AT LEAST 0.5 PERCENT completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r3-m3-auth",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "Sistema de autenticación",
+              "uri": "/program/3c7a2577-1739-4794-9a5a-1dcfb0c974af",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r3-m3-booking",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "Agenda de belleza",
+              "uri": "/program/f37cf17a-3ed7-46ae-bbde-206a700a3c91",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

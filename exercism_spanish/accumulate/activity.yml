@@ -1,5 +1,5 @@
-_id: /activity/program/2e5c2818-ad5f-4a32-95dc-869416f62e33
-uri: /activity/program/2e5c2818-ad5f-4a32-95dc-869416f62e33
+_id: /program/2e5c2818-ad5f-4a32-95dc-869416f62e33
+uri: /program/2e5c2818-ad5f-4a32-95dc-869416f62e33
 title: Accumulate
 description: "Implementa la operación `accumulate`, que recibe una colección y una operación para aplicar a cada elemento, y regresa una nueva colección con los resultados."
 type: prog

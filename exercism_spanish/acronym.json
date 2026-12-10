@@ -1,1 +1,82 @@
-{"_id": "/activity/program/520f9ec8-91ea-422e-b35d-17aad6079c74", "uri": "/activity/program/520f9ec8-91ea-422e-b35d-17aad6079c74", "title": "Acr\u00f3nimo", "description": "Convierte una frase larga en su acr\u00f3nimo.", "type": "prog", "lang": "csharp", "level": "principiante", "tags": ["csharp", "strings", "parsing"], "source": "Exercism C# Track", "source_url": "https://github.com/exercism/csharp", "license": "MIT License", "author": "ErikSchierboom", "contributors": [{"name": "ErikSchierboom", "role": "source-author"}, {"name": "bressain", "role": "upstream-contributor"}, {"name": "j2jensen", "role": "upstream-contributor"}, {"name": "jwood803", "role": "upstream-contributor"}, {"name": "mattcbaker", "role": "upstream-contributor"}, {"name": "robkeim", "role": "upstream-contributor"}, {"name": "vgrigoriu", "role": "upstream-contributor"}, {"name": "wolf99", "role": "upstream-contributor"}, {"name": "yvincent", "role": "upstream-contributor"}, {"name": "GPT-5.4", "role": "ai-assistant", "provider": "OpenAI", "model": "gpt-5.4"}], "adaptation": {"adapted_from": "acronym", "notes": "Adaptado al formato de Protoboard y traducido a espa\u00f1ol de M\u00e9xico."}, "upstream_exercise_url": "https://github.com/monkbroc", "upstream_source": "Julien Vanier", "upstream_contributors": ["bressain", "j2jensen", "jwood803", "mattcbaker", "robkeim", "vgrigoriu", "wolf99", "yvincent"], "unit_test": "public class AcronymTests\n{\n    [Fact]\n    public void Basic()\n    {\n        Assert.Equal(\"PNG\", Acronym.Abbreviate(\"Portable Network Graphics\"));\n    }\n\n    [Fact]\n    public void Lowercase_words()\n    {\n        Assert.Equal(\"ROR\", Acronym.Abbreviate(\"Ruby on Rails\"));\n    }\n\n    [Fact]\n    public void Punctuation()\n    {\n        Assert.Equal(\"FIFO\", Acronym.Abbreviate(\"First In, First Out\"));\n    }\n\n    [Fact]\n    public void All_caps_word()\n    {\n        Assert.Equal(\"GIMP\", Acronym.Abbreviate(\"GNU Image Manipulation Program\"));\n    }\n\n    [Fact]\n    public void Punctuation_without_whitespace()\n    {\n        Assert.Equal(\"CMOS\", Acronym.Abbreviate(\"Complementary metal-oxide semiconductor\"));\n    }\n\n    [Fact]\n    public void Very_long_abbreviation()\n    {\n        Assert.Equal(\"ROTFLSHTMDCOALM\", Acronym.Abbreviate(\"Rolling On The Floor Laughing So Hard That My Dogs Came Over And Licked Me\"));\n    }\n\n    [Fact]\n    public void Consecutive_delimiters()\n    {\n        Assert.Equal(\"SIMUFTA\", Acronym.Abbreviate(\"Something - I made up from thin air\"));\n    }\n\n    [Fact]\n    public void Apostrophes()\n    {\n        Assert.Equal(\"HC\", Acronym.Abbreviate(\"Halley's Comet\"));\n    }\n\n    [Fact]\n    public void Underscore_emphasis()\n    {\n        Assert.Equal(\"TRNT\", Acronym.Abbreviate(\"The Road _Not_ Taken\"));\n    }\n}\n", "initial_code": "public static class Acronym\n{\n    public static string Abbreviate(string phrase)\n    {\n        throw new NotImplementedException(\"Implementa esta funci\u00f3n.\");\n    }\n}\n", "instructions": "<h1>Instrucciones</h1>\n<p>Convierte una frase en su acr\u00f3nimo.</p>\n<p>En programaci\u00f3n y en tecnolog\u00eda se usan acr\u00f3nimos todo el tiempo.</p>\n<p>Escribe un programa que convierta un nombre largo, como <code>Portable Network Graphics</code>, en su acr\u00f3nimo: <code>PNG</code>.</p>\n<p>La puntuaci\u00f3n se maneja as\u00ed: los guiones cuentan como separadores de palabras, igual que los espacios en blanco. El resto de los signos de puntuaci\u00f3n se pueden ignorar.</p>\n<p>Por ejemplo:</p>\n<table>\n<thead>\n<tr>\n<th>Input</th>\n<th>Output</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>As Soon As Possible</td>\n<td>ASAP</td>\n</tr>\n<tr>\n<td>Liquid-crystal display</td>\n<td>LCD</td>\n</tr>\n<tr>\n<td>Thank George It's Friday!</td>\n<td>TGIF</td>\n</tr>\n</tbody>\n</table>"}
+{
+  "_id": "/program/520f9ec8-91ea-422e-b35d-17aad6079c74",
+  "uri": "/program/520f9ec8-91ea-422e-b35d-17aad6079c74",
+  "title": "Acrónimo",
+  "description": "Convierte una frase larga en su acrónimo.",
+  "type": "prog",
+  "lang": "csharp",
+  "level": "principiante",
+  "tags": [
+    "csharp",
+    "strings",
+    "parsing"
+  ],
+  "source": "Exercism C# Track",
+  "source_url": "https://github.com/exercism/csharp",
+  "license": "MIT License",
+  "author": "ErikSchierboom",
+  "contributors": [
+    {
+      "name": "ErikSchierboom",
+      "role": "source-author"
+    },
+    {
+      "name": "bressain",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "j2jensen",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "jwood803",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "mattcbaker",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "robkeim",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "vgrigoriu",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "wolf99",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "yvincent",
+      "role": "upstream-contributor"
+    },
+    {
+      "name": "GPT-5.4",
+      "role": "ai-assistant",
+      "provider": "OpenAI",
+      "model": "gpt-5.4"
+    }
+  ],
+  "adaptation": {
+    "adapted_from": "acronym",
+    "notes": "Adaptado al formato de Protoboard y traducido a español de México."
+  },
+  "upstream_exercise_url": "https://github.com/monkbroc",
+  "upstream_source": "Julien Vanier",
+  "upstream_contributors": [
+    "bressain",
+    "j2jensen",
+    "jwood803",
+    "mattcbaker",
+    "robkeim",
+    "vgrigoriu",
+    "wolf99",
+    "yvincent"
+  ],
+  "unit_test": "public class AcronymTests\n{\n    [Fact]\n    public void Basic()\n    {\n        Assert.Equal(\"PNG\", Acronym.Abbreviate(\"Portable Network Graphics\"));\n    }\n\n    [Fact]\n    public void Lowercase_words()\n    {\n        Assert.Equal(\"ROR\", Acronym.Abbreviate(\"Ruby on Rails\"));\n    }\n\n    [Fact]\n    public void Punctuation()\n    {\n        Assert.Equal(\"FIFO\", Acronym.Abbreviate(\"First In, First Out\"));\n    }\n\n    [Fact]\n    public void All_caps_word()\n    {\n        Assert.Equal(\"GIMP\", Acronym.Abbreviate(\"GNU Image Manipulation Program\"));\n    }\n\n    [Fact]\n    public void Punctuation_without_whitespace()\n    {\n        Assert.Equal(\"CMOS\", Acronym.Abbreviate(\"Complementary metal-oxide semiconductor\"));\n    }\n\n    [Fact]\n    public void Very_long_abbreviation()\n    {\n        Assert.Equal(\"ROTFLSHTMDCOALM\", Acronym.Abbreviate(\"Rolling On The Floor Laughing So Hard That My Dogs Came Over And Licked Me\"));\n    }\n\n    [Fact]\n    public void Consecutive_delimiters()\n    {\n        Assert.Equal(\"SIMUFTA\", Acronym.Abbreviate(\"Something - I made up from thin air\"));\n    }\n\n    [Fact]\n    public void Apostrophes()\n    {\n        Assert.Equal(\"HC\", Acronym.Abbreviate(\"Halley's Comet\"));\n    }\n\n    [Fact]\n    public void Underscore_emphasis()\n    {\n        Assert.Equal(\"TRNT\", Acronym.Abbreviate(\"The Road _Not_ Taken\"));\n    }\n}\n",
+  "initial_code": "public static class Acronym\n{\n    public static string Abbreviate(string phrase)\n    {\n        throw new NotImplementedException(\"Implementa esta función.\");\n    }\n}\n",
+  "correct_code": "using System.Text.RegularExpressions;\n\npublic static class Acronym\n{\n    public static string Abbreviate(string phrase)\n    {\n        return Words(phrase).Aggregate(\"\", (abbr, word) => abbr + char.ToUpperInvariant(word[0]));\n    }\n\n    private static IEnumerable<string> Words(string phrase)\n    {\n        return Regex.Matches(phrase, \"[A-Z]+[a-z']*|[a-z']+\").Cast<Match>().Select(m => m.Value);\n    }\n}\n",
+  "instructions": "<h1>Instrucciones</h1>\n\n<p>Convierte una frase en su acrónimo.</p>\n\n<p>En programación y en tecnología se usan acrónimos todo el tiempo.</p>\n\n<p>Escribe un programa que convierta un nombre largo, como <code>Portable Network Graphics</code>, en su acrónimo: <code>PNG</code>.</p>\n\n<p>La puntuación se maneja así: los guiones cuentan como separadores de palabras, igual que los espacios en blanco. El resto de los signos de puntuación se pueden ignorar.</p>\n\n<p>Por ejemplo:</p>\n\n<table>\n<thead>\n<tr>\n  <th>Input</th>\n  <th>Output</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n  <td>As Soon As Possible</td>\n  <td>ASAP</td>\n</tr>\n<tr>\n  <td>Liquid-crystal display</td>\n  <td>LCD</td>\n</tr>\n<tr>\n  <td>Thank George It's Friday!</td>\n  <td>TGIF</td>\n</tr>\n</tbody>\n</table>\n"
+}

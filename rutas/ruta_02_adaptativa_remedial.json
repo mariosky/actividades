@@ -1,0 +1,196 @@
+[
+  {
+    "id": "ruta-02-root",
+    "order": 0,
+    "learning_activity": {
+      "name": "Ruta 2: C# Adaptativo (Diagnóstico + Remedial)",
+      "uri": "/activity/ruta-02-csharp-adaptativa",
+      "is_container": true,
+      "is_visible": true,
+      "order_in_container": 0,
+      "choice_exit": true,
+      "attempt_limit": 100,
+      "available_from": null,
+      "available_until": null,
+      "rules": "",
+      "rollup_rule": "completed IF All completed",
+      "rollup_progress": true
+    },
+    "children": [
+      {
+        "id": "r2-mod1",
+        "order": 0,
+        "learning_activity": {
+          "name": "Módulo 1: Diagnóstico Inicial",
+          "uri": "/activity/ruta-02-mod-1-diagnostico",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 0,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "",
+          "rollup_rule": "completed IF All completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r2-m1-quiz",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "Quiz Diagnóstico (máx. 2 intentos)",
+              "uri": "/quiz/db3d6a34-c1b5-11ed-afa1-0242ac120002",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": false,
+              "attempt_limit": 2,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "r2-mod2",
+        "order": 1,
+        "learning_activity": {
+          "name": "Módulo 2: Refuerzo Remedial (solo si diagnóstico < 80)",
+          "uri": "/activity/ruta-02-mod-2-remedial",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 1,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "{\"mode\":\"all\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/quiz/db3d6a34-c1b5-11ed-afa1-0242ac120002\",\"field\":\"num_attempts\",\"operator\":\">=\",\"value\":1},{\"scope\":\"activity\",\"uri\":\"/quiz/db3d6a34-c1b5-11ed-afa1-0242ac120002\",\"field\":\"objective_measure\",\"operator\":\"<\",\"value\":80}],\"then\":\"enabled\",\"else\":\"skip\"}",
+          "rollup_rule": "completed IF Any completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r2-m2-const",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "Refuerzo: Constructores en C#",
+              "uri": "/activity/7330df52-8b90-11e7-9241-3401663b8331",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": true,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r2-m2-herencia",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "Refuerzo: Herencia en C#",
+              "uri": "/activity/7330df52-8b90-11e7-9249-0401663b8331",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": true,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "r2-mod3",
+        "order": 2,
+        "learning_activity": {
+          "name": "Módulo 3: Reto Práctico (elige 2 de 3 ejercicios)",
+          "uri": "/activity/ruta-02-mod-3-retos",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 2,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "{\"mode\":\"any\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/quiz/db3d6a34-c1b5-11ed-afa1-0242ac120002\",\"field\":\"objective_measure\",\"operator\":\">=\",\"value\":80},{\"scope\":\"activity\",\"uri\":\"/activity/ruta-02-mod-2-remedial\",\"field\":\"progress_status\",\"operator\":\"==\",\"value\":\"completed\"}],\"then\":\"enabled\",\"else\":\"disabled\"}",
+          "rollup_rule": "completed IF AT LEAST 2 COUNT completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r2-m3-birds",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "Observadora de aves",
+              "uri": "/program/d520ce25-3d19-4e67-af13-7b36747b29b3",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r2-m3-trolls",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "El ataque de los troles",
+              "uri": "/program/db1f4ce3-a641-4fe6-bc73-13967ada18cd",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r2-m3-calc",
+            "order": 2,
+            "children": [],
+            "learning_activity": {
+              "name": "Dilema de calculadora",
+              "uri": "/program/7f02baa1-0c91-492a-becd-2590fe61846b",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 2,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

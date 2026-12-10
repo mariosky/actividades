@@ -1,0 +1,157 @@
+[
+  {
+    "id": "ruta-01-root",
+    "order": 0,
+    "learning_activity": {
+      "name": "Ruta 1: C# Secuencial con Bloqueos",
+      "uri": "/activity/ruta-01-csharp-secuencial",
+      "is_container": true,
+      "is_visible": true,
+      "order_in_container": 0,
+      "choice_exit": true,
+      "attempt_limit": 100,
+      "available_from": null,
+      "available_until": null,
+      "rules": "",
+      "rollup_rule": "completed IF All completed",
+      "rollup_progress": true
+    },
+    "children": [
+      {
+        "id": "r1-mod1",
+        "order": 0,
+        "learning_activity": {
+          "name": "Módulo 1: Fundamentos (All completed)",
+          "uri": "/activity/ruta-01-mod-1-fundamentos",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 0,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "",
+          "rollup_rule": "completed IF All completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r1-m1-video",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "Video: Constructores en C#",
+              "uri": "/video/337ce730-3aab-11f1-a483-eba72d07dd46",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": true,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r1-m1-lectura",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "Lectura: Constructores en C#",
+              "uri": "/activity/7330df52-8b90-11e7-9241-3401663b8331",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": true,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "{\"mode\":\"all\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/video/337ce730-3aab-11f1-a483-eba72d07dd46\",\"field\":\"progress_status\",\"operator\":\"==\",\"value\":\"completed\"}],\"then\":\"enabled\",\"else\":\"disabled\"}",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r1-m1-quiz",
+            "order": 2,
+            "children": [],
+            "learning_activity": {
+              "name": "Quiz: Clases y Propiedades (máx. 3 intentos)",
+              "uri": "/quiz/db3d6a34-c1b5-11ed-afa1-0242ac120002",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 2,
+              "choice_exit": false,
+              "attempt_limit": 3,
+              "available_from": null,
+              "available_until": null,
+              "rules": "{\"mode\":\"all\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/activity/7330df52-8b90-11e7-9241-3401663b8331\",\"field\":\"progress_status\",\"operator\":\"==\",\"value\":\"completed\"}],\"then\":\"enabled\",\"else\":\"disabled\"}",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "r1-mod2",
+        "order": 1,
+        "learning_activity": {
+          "name": "Módulo 2: Práctica C# (desbloqueado al completar Módulo 1)",
+          "uri": "/activity/ruta-01-mod-2-practica",
+          "is_container": true,
+          "is_visible": true,
+          "order_in_container": 1,
+          "choice_exit": false,
+          "attempt_limit": 100,
+          "available_from": null,
+          "available_until": null,
+          "rules": "{\"mode\":\"all\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/activity/ruta-01-mod-1-fundamentos\",\"field\":\"progress_status\",\"operator\":\"==\",\"value\":\"completed\"}],\"then\":\"enabled\",\"else\":\"disabled\"}",
+          "rollup_rule": "completed IF All completed",
+          "rollup_progress": true
+        },
+        "children": [
+          {
+            "id": "r1-m2-annalyn",
+            "order": 0,
+            "children": [],
+            "learning_activity": {
+              "name": "La infiltración de Annalyn",
+              "uri": "/program/5d275a16-f5a7-4273-93d6-36335d1107ca",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 0,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          },
+          {
+            "id": "r1-m2-cars",
+            "order": 1,
+            "children": [],
+            "learning_activity": {
+              "name": "Ensamblaje de autos",
+              "uri": "/program/bc63f680-11e9-4fc1-b45a-df0b7c46667f",
+              "is_container": false,
+              "is_visible": true,
+              "order_in_container": 1,
+              "choice_exit": false,
+              "attempt_limit": 100,
+              "available_from": null,
+              "available_until": null,
+              "rules": "{\"mode\":\"all\",\"conditions\":[{\"scope\":\"activity\",\"uri\":\"/program/5d275a16-f5a7-4273-93d6-36335d1107ca\",\"field\":\"progress_status\",\"operator\":\"==\",\"value\":\"completed\"}],\"then\":\"enabled\",\"else\":\"disabled\"}",
+              "rollup_rule": "completed IF All completed",
+              "rollup_progress": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

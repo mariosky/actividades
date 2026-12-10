@@ -133,7 +133,7 @@ def yaml_lines(data, indent: int = 0) -> list[str]:
 
 def build_activity_metadata(slug: str, config: dict, license_name: str) -> dict:
     activity_uuid = uuid4()
-    activity_uri = f"/activity/program/{activity_uuid}"
+    activity_uri = f"/program/{activity_uuid}"
     authors = config.get("authors") or []
     author_name = ", ".join(authors) if authors else "Exercism / autor original"
     contributors = [{"name": author_name, "role": "source-author"}]
