@@ -1,0 +1,43 @@
+schema_version: 1
+uri: /activity/erl-pm-funciones-guardas
+type: text
+title: "Cláusulas de función, mapas y guardas en Erlang"
+description: Escribe múltiples cláusulas separadas por ; y terminadas en ., usa guardas when, pattern matching en mapas (:=) y recursión estructural en Erlang.
+lang: erlang
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+  - recursion
+concepts:
+  - clausulas-funcion
+  - guardas-when
+  - mapas-erlang
+  - recursion-estructural
+prerequisites:
+  - pattern-matching
+learning_objectives:
+  - Escribir funciones con múltiples cláusulas separadas por ; y cerradas con . en Erlang.
+  - Usar guardas when y expresiones case ... of ... end.
+  - Desestructurar y actualizar mapas con := en Erlang.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura sobre cláusulas de función, guardas, mapas y recursión en Erlang (es-MX)."

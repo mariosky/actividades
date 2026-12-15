@@ -1,0 +1,91 @@
+schema_version: 1
+slug: erlang-pattern-matching
+title: "Pattern Matching en Erlang: Tuplas, Listas y Guardas"
+description: "Explora el mismo recorrido de Pattern Matching en Erlang para compararlo con Elixir: variables de asignación única, átomos en minúscula, cláusulas con ;/., mapas := y guardas."
+level: principiante
+lang: erlang
+locale: es-MX
+status: published
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+  - ruta
+author:
+  name: Mario García Valdez
+  role: human-editor
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - route_structure
+    - activities
+  human_reviewed: false
+  prompt_summary: "Diseñar y generar ruta completa de Pattern Matching en Erlang paralela a Elixir siguiendo Content Spec v1."
+
+rollup_rule: "completed IF All completed"
+modules:
+  - id: mod-1-fundamentos
+    name: "Módulo 1: Asignación única y cláusulas"
+    rollup_rule: "completed IF All completed"
+    items:
+      - uri: /activity/erl-pm-operador-match
+        name: "Lectura: Variables, átomos y [H | T] en Erlang"
+      - uri: /activity/erl-pm-funciones-guardas
+        name: "Lectura: Cláusulas (;/.), mapas := y guardas"
+      - uri: /quiz/erl-pm-quiz-conceptos
+        name: "Quiz: Pattern Matching en Erlang"
+        attempt_limit: 3
+        rules:
+          mode: all
+          conditions:
+            - scope: activity
+              uri: /activity/erl-pm-operador-match
+              field: progress_status
+              operator: "=="
+              value: completed
+            - scope: activity
+              uri: /activity/erl-pm-funciones-guardas
+              field: progress_status
+              operator: "=="
+              value: completed
+          then: enabled
+          else: disabled
+
+  - id: mod-2-practica
+    name: "Módulo 2: Práctica guiada"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/erlang-pattern-matching-mod-1-fundamentos
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/erl-pm-ej-respuestas-tuplas
+        name: "Ejercicio 1: Tuplas {ok, Valor} y cláusulas"
+      - uri: /program/erl-pm-ej-listas-recursion
+        name: "Ejercicio 2: Listas [H | T] y recursión"
+
+  - id: mod-3-reto
+    name: "Módulo 3: Reto integrador"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/erlang-pattern-matching-mod-2-practica
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/erl-pm-ej-evaluador-comandos
+        name: "Reto: Procesador de comandos en Erlang"

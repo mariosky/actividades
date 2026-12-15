@@ -1,0 +1,97 @@
+schema_version: 1
+uri: /quiz/erl-pm-quiz-conceptos
+type: quiz
+title: "Quiz: Pattern Matching y sintaxis en Erlang"
+description: Comprueba tu dominio de variables de asignación única, puntuación de cláusulas (;/.) y mapas (:=) en Erlang.
+lang: erlang
+locale: es-MX
+level: principiante
+estimated_minutes: 6
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+concepts:
+  - pattern-matching
+  - asignacion-unica
+  - clausulas-funcion
+  - mapas-erlang
+prerequisites:
+  - pattern-matching
+learning_objectives:
+  - Distinguir variables y átomos en Erlang frente a Elixir.
+  - Usar correctamente ;, ., := y asignación única en Erlang.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - questions
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Quiz de 4 preguntas sobre pattern matching en Erlang (es-MX)."
+satisfied_at_least: 3
+questions:
+  - id: 1
+    question: "Si en Erlang ejecutas primero X = 10 y enseguida X = 20 en el mismo ámbito, ¿qué ocurre?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "Lanza una excepción badmatch porque las variables en Erlang son de asignación única."
+      - "X cambia su valor a 20 igual que en Elixir."
+      - "No compila porque falta el operador ^."
+      - "X queda con la tupla {10, 20}."
+    answer: [1, 0, 0, 0]
+    hints:
+      - "En Erlang no existe re-binding; una variable ligada siempre exige coincidencia con su valor."
+    answer_text:
+      - "Erlang lanza {badmatch, 20} porque X ya está ligada a 10 y no puede re-ligarse."
+
+  - id: 2
+    question: "¿Cuáles de las siguientes afirmaciones sobre sintaxis de Erlang son verdaderas?"
+    interaction: choiceInteraction
+    type: multi
+    options:
+      - "Las variables empiezan con letra Mayúscula (o guion bajo _)."
+      - "Los átomos empiezan con letra minúscula (como ok o error)."
+      - "Las múltiples cláusulas de una función se separan con punto y coma (;) y la última termina con punto (.)."
+      - "Todas las funciones de un módulo son públicas automáticamente sin -export."
+    answer: [1, 1, 1, 0]
+    hints:
+      - "En Erlang solo son públicas las funciones listadas en -export([...])."
+    answer_text:
+      - "Variables en Mayúscula, átomos en minúscula, cláusulas con ;/. y exportación explícita con -export."
+
+  - id: 3
+    question: "En Erlang, ¿qué operador de dos caracteres se usa dentro de un patrón de mapa #{clave ___ Valor} para hacer pattern matching sobre una clave?"
+    interaction: textEntryInteraction
+    type: str
+    answer: ":="
+    hints:
+      - "Para crear mapas se usa =>; para hacer match o actualizar claves existentes se usa el operador con dos puntos."
+    answer_text:
+      - ":="
+
+  - id: 4
+    question: "¿Qué operador se usa en una guarda when de Erlang para calcular el residuo de la división entera (equivalente a rem(h, 2) en Elixir)?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "H rem 2 =:= 0"
+      - "H % 2 == 0"
+      - "rem(H, 2) == 0"
+      - "H mod 2 =:= 0"
+    answer: [1, 0, 0, 0]
+    hints:
+      - "En Erlang rem es un operador infijo."
+    answer_text:
+      - "En Erlang rem es operador infijo: H rem 2 =:= 0."

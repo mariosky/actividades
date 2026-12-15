@@ -1,0 +1,48 @@
+schema_version: 1
+uri: /program/erl-pm-ej-evaluador-comandos
+type: prog
+title: "Reto: Procesador de comandos sobre mapas y tuplas en Erlang"
+description: "Combina pattern matching en mapas (:=), tuplas de comando, guardas when y case ... of ... end para procesar transacciones en Erlang."
+lang: erlang
+locale: es-MX
+level: principiante
+estimated_minutes: 20
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+  - mapas
+  - recursion
+concepts:
+  - pattern-matching
+  - mapas-erlang
+  - guardas-when
+  - recursion-estructural
+prerequisites:
+  - pattern-matching
+  - clausulas-funcion
+  - listas-cabeza-cola
+learning_objectives:
+  - Aplicar pattern matching y actualización inmutable de mapas con := en Erlang.
+  - Encadenar comandos recursivamente con case ... of ... end deteniéndose ante el primer error.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio integrador de pattern matching con mapas y tuplas en Erlang paralelo al de Elixir (es-MX)."

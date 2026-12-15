@@ -1,0 +1,42 @@
+schema_version: 1
+uri: /activity/erl-pm-operador-match
+type: text
+title: "Pattern Matching en Erlang: variables de asignación única, átomos y listas"
+description: "Aprende las bases del pattern matching en Erlang y compáralo con Elixir: variables en Mayúscula, átomos en minúscula, badmatch y [H | T]."
+lang: erlang
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+concepts:
+  - pattern-matching
+  - asignacion-unica
+  - atomos-erlang
+  - listas-cabeza-cola
+prerequisites:
+  - sintaxis-basica-erlang
+learning_objectives:
+  - Distinguir la sintaxis de variables (Mayúscula) y átomos (minúscula) en Erlang.
+  - Explicar cómo la asignación única en Erlang evita el re-binding sin necesitar operador pin.
+  - Desestructurar tuplas {ok, Valor} y listas [H | T] en Erlang.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura introductoria sobre pattern matching en Erlang comparado con Elixir (es-MX)."

@@ -1,0 +1,45 @@
+schema_version: 1
+uri: /program/erl-pm-ej-listas-recursion
+type: prog
+title: "Listas [H | T] y recursión estructural en Erlang"
+description: Desestructura listas con [H | T] y combina cláusulas de función con guardas rem en Erlang.
+lang: erlang
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+  - recursion
+concepts:
+  - listas-cabeza-cola
+  - recursion-estructural
+  - guardas-when
+prerequisites:
+  - pattern-matching
+  - clausulas-funcion
+learning_objectives:
+  - Desestructurar listas en Erlang con [] y [H | T].
+  - Aplicar guardas when con operador infijo rem en funciones recursivas.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de listas [H | T] y recursión con guardas en Erlang paralelo al de Elixir (es-MX)."

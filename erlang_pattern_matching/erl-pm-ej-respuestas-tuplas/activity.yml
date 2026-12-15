@@ -1,0 +1,44 @@
+schema_version: 1
+uri: /program/erl-pm-ej-respuestas-tuplas
+type: prog
+title: "Respuestas con tuplas etiquetadas y cláusulas en Erlang"
+description: Practica pattern matching en Erlang con tuplas {ok, Valor}, {error, Motivo}, cláusulas separadas por ; y variables repetidas.
+lang: erlang
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - erlang
+  - funcional
+  - pattern-matching
+  - tuplas
+concepts:
+  - pattern-matching
+  - tuplas
+  - clausulas-funcion
+prerequisites:
+  - pattern-matching
+learning_objectives:
+  - Escribir múltiples cláusulas en Erlang separadas por ; y terminadas con .
+  - Despachar tuplas {ok, Valor} y {error, Motivo} y comparar igualdad mediante variable repetida.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de tuplas etiquetadas y cláusulas en Erlang paralelo al de Elixir (es-MX)."
