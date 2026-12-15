@@ -1,0 +1,43 @@
+schema_version: 1
+uri: /activity/cs-constructores-fundamentos
+type: text
+title: "Constructores en C#: inicialización, this y validación"
+description: Aprende qué es un constructor en C#, cómo garantiza objetos válidos desde su creación y cuándo desaparece el constructor por defecto.
+lang: csharp
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - csharp
+  - poo
+  - constructores
+concepts:
+  - constructores
+  - encapsulamiento
+  - validacion-invariantes
+  - this
+prerequisites:
+  - clases-basicas
+  - propiedades-csharp
+learning_objectives:
+  - Definir constructores con parámetros en C# para inicializar el estado de un objeto.
+  - Explicar cuándo el compilador genera o deja de generar el constructor sin parámetros.
+  - Validar argumentos en el constructor para mantener invariantes de clase.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura introductoria sobre constructores, this y validación en C# (es-MX)."

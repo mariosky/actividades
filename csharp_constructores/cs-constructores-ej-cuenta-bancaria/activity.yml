@@ -1,0 +1,45 @@
+schema_version: 1
+uri: /program/cs-constructores-ej-cuenta-bancaria
+type: prog
+title: "Cuenta bancaria con validación en constructores"
+description: "Implementa una clase CuentaBancaria en C# con constructores validados, sobrecarga con : this(...) y depósito seguro."
+lang: csharp
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - csharp
+  - poo
+  - constructores
+  - validacion
+concepts:
+  - constructores
+  - validacion-invariantes
+  - encadenamiento-this
+  - encapsulamiento
+prerequisites:
+  - constructores
+learning_objectives:
+  - "Validar invariantes de dominio dentro de un constructor lanzando ArgumentException y ArgumentOutOfRangeException."
+  - "Encadenar una sobrecarga de constructor mediante : this(...)."
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de constructores con validación y : this(...) en C# (es-MX)."

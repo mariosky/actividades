@@ -1,0 +1,45 @@
+schema_version: 1
+uri: /program/cs-constructores-ej-producto-sobrecarga
+type: prog
+title: "Catálogo de productos con sobrecarga de constructores"
+description: "Diseña tres constructores encadenados con : this(...) en una clase Producto y calcula el valor del inventario."
+lang: csharp
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - csharp
+  - poo
+  - constructores
+  - sobrecarga
+concepts:
+  - sobrecarga-constructores
+  - encadenamiento-this
+  - validacion-invariantes
+prerequisites:
+  - constructores
+  - sobrecarga-constructores
+learning_objectives:
+  - Encadenar múltiples sobrecargas de constructores hacia un constructor principal.
+  - Centralizar validaciones de dominio en un único constructor.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de sobrecarga y encadenamiento de constructores con : this(...) en C# (es-MX)."

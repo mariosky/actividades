@@ -1,0 +1,43 @@
+schema_version: 1
+uri: /activity/cs-constructores-sobrecarga-encadenamiento
+type: text
+title: "Sobrecarga y encadenamiento de constructores (: this y : base)"
+description: "Domina la sobrecarga de constructores, el encadenamiento con : this(...) para no repetir código y la inicialización de clases base con : base(...)."
+lang: csharp
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - csharp
+  - poo
+  - constructores
+  - herencia
+concepts:
+  - sobrecarga-constructores
+  - encadenamiento-this
+  - encadenamiento-base
+  - herencia
+prerequisites:
+  - constructores
+learning_objectives:
+  - "Sobrecargar constructores para ofrecer distintas formas de inicializar una clase."
+  - "Encadenar constructores con : this(...) para centralizar validaciones sin duplicar lógica."
+  - "Invocar constructores de la clase padre mediante : base(...) en jerarquías de herencia."
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura sobre sobrecarga y encadenamiento de constructores con : this y : base en C# (es-MX)."

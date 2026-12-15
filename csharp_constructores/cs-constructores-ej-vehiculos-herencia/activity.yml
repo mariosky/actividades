@@ -1,0 +1,47 @@
+schema_version: 1
+uri: /program/cs-constructores-ej-vehiculos-herencia
+type: prog
+title: "Reto: Jerarquía de vehículos con : base(...) y : this(...)"
+description: "Combina encadenamiento hacia la clase base (: base) y sobrecarga (: this) implementando Vehiculo y AutoElectrico en C#."
+lang: csharp
+locale: es-MX
+level: principiante
+estimated_minutes: 20
+tags:
+  - csharp
+  - poo
+  - constructores
+  - herencia
+concepts:
+  - encadenamiento-base
+  - encadenamiento-this
+  - herencia
+  - validacion-invariantes
+prerequisites:
+  - constructores
+  - sobrecarga-constructores
+  - encadenamiento-base
+learning_objectives:
+  - "Inicializar correctamente una clase base desde una subclase mediante : base(...)."
+  - "Combinar : this(...) y : base(...) en una misma clase derivada sin duplicar validaciones."
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio integrador de constructores con herencia (: base y : this) en C# (es-MX)."

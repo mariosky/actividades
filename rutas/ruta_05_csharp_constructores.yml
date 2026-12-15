@@ -1,0 +1,91 @@
+schema_version: 1
+slug: csharp-constructores-poo
+title: "Constructores en C#: Validación, Sobrecarga y Herencia"
+description: "Aprende a inicializar objetos válidos en C# desde cero: constructores con parámetros, validación de invariantes, sobrecarga con : this(...) y herencia con : base(...)."
+level: principiante
+lang: csharp
+locale: es-MX
+status: published
+tags:
+  - csharp
+  - poo
+  - constructores
+  - ruta
+author:
+  name: Mario García Valdez
+  role: human-editor
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - route_structure
+    - activities
+  human_reviewed: false
+  prompt_summary: "Diseñar y generar ruta completa de Constructores en C# siguiendo Content Spec v1."
+
+rollup_rule: "completed IF All completed"
+modules:
+  - id: mod-1-fundamentos
+    name: "Módulo 1: Fundamentos y sobrecarga"
+    rollup_rule: "completed IF All completed"
+    items:
+      - uri: /activity/cs-constructores-fundamentos
+        name: "Lectura: Constructores, this y validación"
+      - uri: /activity/cs-constructores-sobrecarga-encadenamiento
+        name: "Lectura: Sobrecarga y encadenamiento (: this y : base)"
+      - uri: /quiz/cs-constructores-quiz-conceptos
+        name: "Quiz: Constructores y herencia"
+        attempt_limit: 3
+        rules:
+          mode: all
+          conditions:
+            - scope: activity
+              uri: /activity/cs-constructores-fundamentos
+              field: progress_status
+              operator: "=="
+              value: completed
+            - scope: activity
+              uri: /activity/cs-constructores-sobrecarga-encadenamiento
+              field: progress_status
+              operator: "=="
+              value: completed
+          then: enabled
+          else: disabled
+
+  - id: mod-2-practica
+    name: "Módulo 2: Práctica guiada"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/csharp-constructores-poo-mod-1-fundamentos
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/cs-constructores-ej-cuenta-bancaria
+        name: "Ejercicio 1: Cuenta bancaria validada"
+      - uri: /program/cs-constructores-ej-producto-sobrecarga
+        name: "Ejercicio 2: Producto con : this(...)"
+
+  - id: mod-3-reto
+    name: "Módulo 3: Reto integrador"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/csharp-constructores-poo-mod-2-practica
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/cs-constructores-ej-vehiculos-herencia
+        name: "Reto: Vehículos con : base(...) y : this(...)"

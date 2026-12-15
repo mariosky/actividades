@@ -1,0 +1,97 @@
+schema_version: 1
+uri: /quiz/cs-constructores-quiz-conceptos
+type: quiz
+title: "Quiz: Constructores, sobrecarga y herencia en C#"
+description: "Verifica tu comprensión sobre constructores por defecto, validaciones, : this(...) y : base(...) en C#."
+lang: csharp
+locale: es-MX
+level: principiante
+estimated_minutes: 6
+tags:
+  - csharp
+  - poo
+  - constructores
+concepts:
+  - constructores
+  - sobrecarga-constructores
+  - encadenamiento-this
+  - encadenamiento-base
+prerequisites:
+  - constructores
+learning_objectives:
+  - "Identificar el comportamiento del constructor por defecto al declarar un constructor con parámetros."
+  - "Distinguir el uso correcto de : this(...) y : base(...) en C#."
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - questions
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Quiz de 4 preguntas sobre constructores, sobrecarga, : this y : base en C# (es-MX)."
+satisfied_at_least: 3
+questions:
+  - id: 1
+    question: "Si defines un constructor public Producto(string nombre) en una clase y no defines ningún otro constructor, ¿qué ocurre al intentar ejecutar new Producto()?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "Error de compilación, porque C# deja de generar el constructor sin parámetros."
+      - "Compila y asigna null a nombre automáticamente."
+      - "Compila, pero lanza NullReferenceException en tiempo de ejecución."
+      - "Invoca al constructor con una cadena vacía."
+    answer: [1, 0, 0, 0]
+    hints:
+      - "El compilador solo genera un constructor sin parámetros cuando la clase no declara ningún constructor explícito."
+    answer_text:
+      - "Al declarar cualquier constructor propio, el compilador ya no genera el constructor sin parámetros por defecto."
+
+  - id: 2
+    question: "¿Cuáles de las siguientes afirmaciones sobre constructores en C# son verdaderas?"
+    interaction: choiceInteraction
+    type: multi
+    options:
+      - "Un constructor no declara tipo de retorno, ni siquiera void."
+      - "Una clase puede tener varios constructores con diferentes listas de parámetros."
+      - "Los constructores de una clase base se heredan automáticamente en las subclases."
+      - "Un constructor puede invocar a otro constructor de la misma clase usando : this(...)."
+    answer: [1, 1, 0, 1]
+    hints:
+      - "Recuerda que en herencia las subclases deben definir sus propios constructores y encadenar con : base(...)."
+    answer_text:
+      - "No tienen tipo de retorno, admiten sobrecarga y se encadenan con : this(...); no se heredan automáticamente."
+
+  - id: 3
+    question: "En una clase derivada que necesita inicializar primero un constructor con parámetros de su clase padre, ¿qué palabra clave se escribe después de los dos puntos?"
+    interaction: textEntryInteraction
+    type: str
+    answer: base
+    hints:
+      - "Es la palabra clave que apunta a la clase padre (por ejemplo, : _____(marca, modelo))."
+    answer_text:
+      - base
+
+  - id: 4
+    question: "Al ejecutar public Cuenta(string titular) : this(titular, 0m) { ... }, ¿en qué orden se ejecutan los cuerpos?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "Primero el cuerpo de Cuenta(string, decimal) y después el cuerpo de Cuenta(string)."
+      - "Primero el cuerpo de Cuenta(string) y después el cuerpo de Cuenta(string, decimal)."
+      - "Solo se ejecuta Cuenta(string, decimal) y el cuerpo de Cuenta(string) nunca se ejecuta."
+      - "Se ejecutan en paralelo."
+    answer: [1, 0, 0, 0]
+    hints:
+      - "El inicializador : this(...) siempre corre antes de entrar al bloque { ... } del constructor que delega."
+    answer_text:
+      - "Primero se ejecuta el constructor delegado por : this(...) y después el cuerpo del constructor llamador."
