@@ -1,0 +1,45 @@
+schema_version: 1
+uri: /program/ex-pm-ej-listas-recursion
+type: prog
+title: "Listas [cabeza | cola] y recursión estructural"
+description: Desestructura listas con [h | t] y combina cláusulas de función con guardas when para recorrer y filtrar recursivamente en Elixir.
+lang: elixir
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - elixir
+  - funcional
+  - pattern-matching
+  - recursion
+concepts:
+  - listas-cabeza-cola
+  - recursion-estructural
+  - guardas-when
+prerequisites:
+  - pattern-matching
+  - clausulas-funcion
+learning_objectives:
+  - Separar cabeza y cola con [h | t] manejando explícitamente el caso base [].
+  - Aplicar guardas when dentro de cláusulas recursivas sobre listas.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de listas [h | t] y recursión estructural con guardas en Elixir (es-MX)."

@@ -1,0 +1,42 @@
+schema_version: 1
+uri: /activity/ex-pm-operador-match
+type: text
+title: "El operador = en Elixir: Pattern Matching y desestructuración"
+description: Comprende por qué = en Elixir es el operador de match, cómo desestructurar tuplas y listas [cabeza | cola], y para qué sirve el operador pin ^.
+lang: elixir
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - elixir
+  - funcional
+  - pattern-matching
+concepts:
+  - pattern-matching
+  - tuplas
+  - listas-cabeza-cola
+  - operador-pin
+prerequisites:
+  - sintaxis-basica-elixir
+learning_objectives:
+  - Distinguir el operador de match (=) de la asignación imperativa tradicional.
+  - Desestructurar tuplas, listas [cabeza | cola] y descartar valores con _.
+  - Usar el operador pin (^) para exigir coincidencia contra un valor ya ligado.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura introductoria sobre el operador =, desestructuración y ^ en Elixir (es-MX)."

@@ -1,0 +1,91 @@
+schema_version: 1
+slug: elixir-pattern-matching
+title: "Pattern Matching en Elixir: Tuplas, Listas y Guardas"
+description: "Domina el núcleo idiomático de Elixir: operador de match (=), desestructuración de tuplas y listas [h | t], múltiples cláusulas de función, mapas y guardas when."
+level: principiante
+lang: elixir
+locale: es-MX
+status: published
+tags:
+  - elixir
+  - funcional
+  - pattern-matching
+  - ruta
+author:
+  name: Mario García Valdez
+  role: human-editor
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - route_structure
+    - activities
+  human_reviewed: false
+  prompt_summary: "Diseñar y generar ruta completa de Pattern Matching en Elixir siguiendo Content Spec v1."
+
+rollup_rule: "completed IF All completed"
+modules:
+  - id: mod-1-fundamentos
+    name: "Módulo 1: Operador de match y cláusulas"
+    rollup_rule: "completed IF All completed"
+    items:
+      - uri: /activity/ex-pm-operador-match
+        name: "Lectura: Operador =, tuplas, listas y ^"
+      - uri: /activity/ex-pm-funciones-guardas
+        name: "Lectura: Funciones, mapas y guardas when"
+      - uri: /quiz/ex-pm-quiz-conceptos
+        name: "Quiz: Pattern Matching en Elixir"
+        attempt_limit: 3
+        rules:
+          mode: all
+          conditions:
+            - scope: activity
+              uri: /activity/ex-pm-operador-match
+              field: progress_status
+              operator: "=="
+              value: completed
+            - scope: activity
+              uri: /activity/ex-pm-funciones-guardas
+              field: progress_status
+              operator: "=="
+              value: completed
+          then: enabled
+          else: disabled
+
+  - id: mod-2-practica
+    name: "Módulo 2: Práctica guiada"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/elixir-pattern-matching-mod-1-fundamentos
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/ex-pm-ej-respuestas-tuplas
+        name: "Ejercicio 1: Tuplas {:ok, v} y cláusulas"
+      - uri: /program/ex-pm-ej-listas-recursion
+        name: "Ejercicio 2: Listas [h | t] y recursión"
+
+  - id: mod-3-reto
+    name: "Módulo 3: Reto integrador"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/elixir-pattern-matching-mod-2-practica
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/ex-pm-ej-evaluador-comandos
+        name: "Reto: Procesador de comandos inmutable"

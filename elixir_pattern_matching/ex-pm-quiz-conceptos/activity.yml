@@ -1,0 +1,98 @@
+schema_version: 1
+uri: /quiz/ex-pm-quiz-conceptos
+type: quiz
+title: "Quiz: Pattern Matching, guardas y listas en Elixir"
+description: Comprueba tu dominio del operador =, desestructuración [h | t], mapas parciales, ^ y cláusulas de función en Elixir.
+lang: elixir
+locale: es-MX
+level: principiante
+estimated_minutes: 6
+tags:
+  - elixir
+  - funcional
+  - pattern-matching
+concepts:
+  - pattern-matching
+  - listas-cabeza-cola
+  - operador-pin
+  - clausulas-funcion
+prerequisites:
+  - pattern-matching
+  - clausulas-funcion
+learning_objectives:
+  - Predecir el resultado de expresiones de pattern matching con listas, tuplas y mapas.
+  - Identificar el uso correcto del operador pin (^) y el orden de cláusulas de función.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - questions
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Quiz de 4 preguntas sobre pattern matching en Elixir (es-MX)."
+satisfied_at_least: 3
+questions:
+  - id: 1
+    question: "Tras ejecutar [h | t] = [10, 20, 30], ¿qué valores tienen h y t?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "h = 10 y t = [20, 30]"
+      - "h = [10] y t = [20, 30]"
+      - "h = 10 y t = 30"
+      - "Lanza MatchError porque la lista tiene 3 elementos"
+    answer: [1, 0, 0, 0]
+    hints:
+      - "La cabeza h es el primer elemento individual y la cola t siempre es la lista con los elementos restantes."
+    answer_text:
+      - "h queda ligado al primer elemento (10) y t a la sublista restante ([20, 30])."
+
+  - id: 2
+    question: "¿Cuáles de las siguientes expresiones hacen match exitoso (sin lanzar MatchError)?"
+    interaction: choiceInteraction
+    type: multi
+    options:
+      - "%{a: x} = %{a: 1, b: 2, c: 3}"
+      - "{:ok, v} = {:ok, 42}"
+      - "[h | t] = []"
+      - "{x, x} = {7, 7}"
+    answer: [1, 1, 0, 1]
+    hints:
+      - "Los mapas permiten match parcial y una variable repetida exige igualdad; en cambio [] no tiene cabeza."
+    answer_text:
+      - "Coinciden el mapa parcial, la tupla etiquetada y la tupla con valores iguales; [h | t] = [] falla."
+
+  - id: 3
+    question: "¿Qué símbolo (un solo carácter) se antepone a una variable en un patrón para exigir que coincida con su valor actual sin re-ligarla?"
+    interaction: textEntryInteraction
+    type: str
+    answer: "^"
+    hints:
+      - "Se conoce como el operador pin (acento circunflejo)."
+    answer_text:
+      - "^"
+
+  - id: 4
+    question: "Si una función tiene dos cláusulas y colocas la cláusula genérica def f(x) ANTES de def f(0), ¿qué ocurre al llamar f(0)?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "Se ejecuta def f(x) porque Elixir evalúa las cláusulas en orden de arriba hacia abajo."
+      - "Se ejecuta def f(0) porque Elixir siempre elige la más específica automáticamente."
+      - "Elixir lanza FunctionClauseError."
+      - "Se ejecutan ambas cláusulas en secuencia."
+    answer: [1, 0, 0, 0]
+    hints:
+      - "El orden en el que escribes las cláusulas define su prioridad."
+    answer_text:
+      - "Elixir evalúa las cláusulas de arriba hacia abajo y ejecuta la primera que coincide."

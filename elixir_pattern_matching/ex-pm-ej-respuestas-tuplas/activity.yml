@@ -1,0 +1,44 @@
+schema_version: 1
+uri: /program/ex-pm-ej-respuestas-tuplas
+type: prog
+title: "Respuestas con tuplas etiquetadas y múltiples cláusulas"
+description: Practica pattern matching en cabezas de función con tuplas {:ok, valor}, {:error, motivo} y patrones con variables repetidas.
+lang: elixir
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - elixir
+  - funcional
+  - pattern-matching
+  - tuplas
+concepts:
+  - pattern-matching
+  - tuplas
+  - clausulas-funcion
+prerequisites:
+  - pattern-matching
+learning_objectives:
+  - Despachar tuplas {:ok, valor} y {:error, motivo} usando múltiples cláusulas de función.
+  - Utilizar variables repetidas en un patrón para verificar igualdad sin if/else.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de tuplas etiquetadas y cláusulas de función en Elixir (es-MX)."

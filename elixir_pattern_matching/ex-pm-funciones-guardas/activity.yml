@@ -1,0 +1,43 @@
+schema_version: 1
+uri: /activity/ex-pm-funciones-guardas
+type: text
+title: "Pattern Matching en funciones, mapas y guardas (when)"
+description: Reemplaza cadenas de if/else por múltiples cláusulas de función, pattern matching parcial en mapas, guardas when y recursión estructural.
+lang: elixir
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - elixir
+  - funcional
+  - pattern-matching
+  - recursion
+concepts:
+  - clausulas-funcion
+  - guardas-when
+  - mapas-pattern-matching
+  - recursion-estructural
+prerequisites:
+  - pattern-matching
+learning_objectives:
+  - Definir múltiples cláusulas de función ordenadas de lo más específico a lo más general.
+  - Combinar pattern matching en mapas y tuplas con guardas when.
+  - Implementar recursión estructural sobre listas usando [] y [cabeza | cola].
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura sobre cláusulas de función, mapas, guardas when y recursión estructural en Elixir (es-MX)."
