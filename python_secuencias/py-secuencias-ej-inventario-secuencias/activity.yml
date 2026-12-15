@@ -1,0 +1,47 @@
+schema_version: 1
+uri: /program/py-secuencias-ej-inventario-secuencias
+type: prog
+title: "Reto: Inventario con listas de tuplas"
+description: Combina listas mutables y tuplas inmutables para consultar y actualizar un inventario sin efectos secundarios.
+lang: python
+locale: es-MX
+level: principiante
+estimated_minutes: 20
+tags:
+  - python
+  - listas
+  - tuplas
+  - secuencias
+concepts:
+  - listas
+  - tuplas
+  - desempaquetado
+  - inmutabilidad
+prerequisites:
+  - listas
+  - tuplas
+  - desempaquetado
+learning_objectives:
+  - Recorrer y desempaquetar listas de tuplas de forma idiomática.
+  - Actualizar registros inmutables construyendo nuevas tuplas dentro de una nueva lista.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio integrador de listas de tuplas en Python (es-MX)."

@@ -1,0 +1,42 @@
+schema_version: 1
+uri: /activity/py-secuencias-listas-intro
+type: text
+title: "Listas en Python: indexación, slicing y mutabilidad"
+description: Aprende a crear, recorrer, rebanar y transformar listas en Python evitando errores comunes de mutabilidad.
+lang: python
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - python
+  - listas
+  - secuencias
+concepts:
+  - listas
+  - indexacion
+  - slicing
+  - mutabilidad
+prerequisites:
+  - variables-python
+  - funciones-basicas
+learning_objectives:
+  - Acceder a elementos de una lista con índices positivos, negativos y slicing.
+  - Distinguir operaciones que mutan una lista en sitio de las que devuelven una nueva lista.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura introductoria sobre listas, slicing y mutabilidad en Python (es-MX)."

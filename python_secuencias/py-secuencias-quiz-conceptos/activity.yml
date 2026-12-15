@@ -1,0 +1,100 @@
+schema_version: 1
+uri: /quiz/py-secuencias-quiz-conceptos
+type: quiz
+title: "Quiz: Listas, slicing y tuplas en Python"
+description: Comprueba tu dominio de indexación, slicing, mutabilidad y desempaquetado en Python antes de pasar a los ejercicios.
+lang: python
+locale: es-MX
+level: principiante
+estimated_minutes: 6
+tags:
+  - python
+  - listas
+  - tuplas
+  - secuencias
+concepts:
+  - listas
+  - tuplas
+  - slicing
+  - mutabilidad
+  - desempaquetado
+prerequisites:
+  - listas
+  - tuplas
+learning_objectives:
+  - Predecir el resultado de expresiones de slicing y mutabilidad en listas.
+  - Identificar la sintaxis correcta de tuplas de un elemento y desempaquetado.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - questions
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Quiz de 4 preguntas sobre listas, slicing, mutabilidad y tuplas en Python (es-MX)."
+satisfied_at_least: 3
+questions:
+  - id: 1
+    question: "Si datos = [10, 20, 30, 40, 50], ¿qué devuelve la expresión datos[1:4]?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "[20, 30, 40]"
+      - "[10, 20, 30, 40]"
+      - "[20, 30, 40, 50]"
+      - "[10, 20, 30]"
+    answer: [1, 0, 0, 0]
+    hints:
+      - "En Python el índice inicial se incluye y el índice final se excluye."
+    answer_text:
+      - "datos[1:4] toma los índices 1, 2 y 3, es decir [20, 30, 40]."
+
+  - id: 2
+    question: "¿Cuál de las siguientes expresiones crea correctamente una tupla de un solo elemento?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "(7)"
+      - "(7,)"
+      - "[7]"
+      - "tuple(7)"
+    answer: [0, 1, 0, 0]
+    hints:
+      - "En Python la coma es lo que crea una tupla, no solo los paréntesis."
+    answer_text:
+      - "(7,) incluye la coma final que indica a Python que es una tupla de longitud 1."
+
+  - id: 3
+    question: "¿Cuáles de las siguientes operaciones NO modifican la lista original xs?"
+    interaction: choiceInteraction
+    type: multi
+    options:
+      - "sorted(xs)"
+      - "xs.sort()"
+      - "xs[::-1]"
+      - "xs.append(99)"
+    answer: [1, 0, 1, 0]
+    hints:
+      - "Recuerda que los métodos .sort() y .append() mutan la lista en sitio y devuelven None."
+    answer_text:
+      - "sorted(xs) y xs[::-1] devuelven nuevas listas sin modificar xs."
+
+  - id: 4
+    question: "Tras ejecutar primero, *medio, ultimo = [1, 2, 3, 4, 5], ¿qué tipo de dato (nombre de clase en Python) tiene la variable medio?"
+    interaction: textEntryInteraction
+    type: str
+    answer: list
+    hints:
+      - "El desempaquetado con asterisco siempre agrupa los elementos sobrantes en una secuencia mutable."
+    answer_text:
+      - list

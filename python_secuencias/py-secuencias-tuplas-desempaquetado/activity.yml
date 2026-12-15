@@ -1,0 +1,41 @@
+schema_version: 1
+uri: /activity/py-secuencias-tuplas-desempaquetado
+type: text
+title: "Tuplas en Python: inmutabilidad y desempaquetado"
+description: Entiende cuándo usar tuplas en lugar de listas, cómo desempaquetar valores y cómo trabajar con listas de tuplas.
+lang: python
+locale: es-MX
+level: principiante
+estimated_minutes: 10
+tags:
+  - python
+  - tuplas
+  - secuencias
+concepts:
+  - tuplas
+  - inmutabilidad
+  - desempaquetado
+prerequisites:
+  - listas
+learning_objectives:
+  - Crear tuplas correctamente (incluyendo tuplas de un solo elemento) y explicar su inmutabilidad.
+  - Utilizar desempaquetado simple y extendido con `*` para escribir código más legible.
+  - Elegir entre lista y tupla según la naturaleza de los datos.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - content
+    - metadata
+  human_reviewed: false
+  prompt_summary: "Lectura sobre tuplas, inmutabilidad y desempaquetado en Python (es-MX)."

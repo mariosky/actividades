@@ -1,0 +1,44 @@
+schema_version: 1
+uri: /program/py-secuencias-ej-coordenadas-tuplas
+type: prog
+title: "Tuplas, retorno múltiple y desempaquetado"
+description: Practica el uso de tuplas inmutables, retorno de múltiples valores y desempaquetado con asterisco en Python.
+lang: python
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - python
+  - tuplas
+  - desempaquetado
+  - secuencias
+concepts:
+  - tuplas
+  - desempaquetado
+  - inmutabilidad
+prerequisites:
+  - tuplas
+learning_objectives:
+  - Devolver múltiples resultados estructurados mediante tuplas.
+  - Utilizar desempaquetado simple y extendido (*) sobre listas y tuplas.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de tuplas, retorno múltiple y desempaquetado en Python (es-MX)."

@@ -1,0 +1,92 @@
+schema_version: 1
+slug: python-secuencias-listas-tuplas
+title: "Secuencias en Python: Listas y Tuplas"
+description: "Domina listas, slicing, mutabilidad, tuplas inmutables y desempaquetado en Python con lecturas breves, quiz de verificación y 3 ejercicios evaluados."
+level: principiante
+lang: python
+locale: es-MX
+status: published
+tags:
+  - python
+  - listas
+  - tuplas
+  - secuencias
+  - ruta
+author:
+  name: Mario García Valdez
+  role: human-editor
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - route_structure
+    - activities
+  human_reviewed: false
+  prompt_summary: "Diseñar y generar ruta completa de Secuencias en Python (Listas y Tuplas) siguiendo Content Spec v1."
+
+rollup_rule: "completed IF All completed"
+modules:
+  - id: mod-1-fundamentos
+    name: "Módulo 1: Fundamentos de Listas y Tuplas"
+    rollup_rule: "completed IF All completed"
+    items:
+      - uri: /activity/py-secuencias-listas-intro
+        name: "Lectura: Listas, slicing y mutabilidad"
+      - uri: /activity/py-secuencias-tuplas-desempaquetado
+        name: "Lectura: Tuplas y desempaquetado"
+      - uri: /quiz/py-secuencias-quiz-conceptos
+        name: "Quiz: Conceptos de Listas y Tuplas"
+        attempt_limit: 3
+        rules:
+          mode: all
+          conditions:
+            - scope: activity
+              uri: /activity/py-secuencias-listas-intro
+              field: progress_status
+              operator: "=="
+              value: completed
+            - scope: activity
+              uri: /activity/py-secuencias-tuplas-desempaquetado
+              field: progress_status
+              operator: "=="
+              value: completed
+          then: enabled
+          else: disabled
+
+  - id: mod-2-practica
+    name: "Módulo 2: Práctica guiada"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/python-secuencias-listas-tuplas-mod-1-fundamentos
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/py-secuencias-ej-limpiar-calificaciones
+        name: "Ejercicio 1: Calificaciones con listas"
+      - uri: /program/py-secuencias-ej-coordenadas-tuplas
+        name: "Ejercicio 2: Tuplas y desempaquetado"
+
+  - id: mod-3-reto
+    name: "Módulo 3: Reto integrador"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/python-secuencias-listas-tuplas-mod-2-practica
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/py-secuencias-ej-inventario-secuencias
+        name: "Reto: Inventario con listas de tuplas"

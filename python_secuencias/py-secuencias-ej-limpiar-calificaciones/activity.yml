@@ -1,0 +1,45 @@
+schema_version: 1
+uri: /program/py-secuencias-ej-limpiar-calificaciones
+type: prog
+title: "Procesamiento de calificaciones con listas"
+description: Filtra, transforma y ordena calificaciones usando comprensiones de listas y slicing sin mutar la lista original.
+lang: python
+locale: es-MX
+level: principiante
+estimated_minutes: 15
+tags:
+  - python
+  - listas
+  - slicing
+  - secuencias
+concepts:
+  - listas
+  - slicing
+  - comprensiones
+  - mutabilidad
+prerequisites:
+  - listas
+learning_objectives:
+  - Filtrar y transformar listas sin mutar la lista de entrada.
+  - Obtener los N mejores elementos combinando sorted() y slicing.
+version: "1.0"
+status: active
+author:
+  name: Mario García Valdez
+  role: human-editor
+contributors:
+  - name: Antigravity
+    role: ai-assistant
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts:
+    - instructions
+    - hints
+    - initial_code
+    - correct_code
+    - unit_test
+  human_reviewed: false
+  prompt_summary: "Ejercicio de listas, slicing y no mutabilidad en Python (es-MX)."
