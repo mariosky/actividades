@@ -8,4 +8,5 @@ collections:
   - csharp_constructores
   - elixir_pattern_matching
   - erlang_pattern_matching
+  - clojure_colecciones
 routes_dir: rutas

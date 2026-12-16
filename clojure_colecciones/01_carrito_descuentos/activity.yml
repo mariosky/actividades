@@ -1,0 +1,26 @@
+schema_version: 1
+uri: /program/clojure-transformacion-pedidos
+type: prog
+title: "Transformación de pedidos con mapas y secuencias en Clojure"
+description: "Practica funciones puras, mapas inmutables, filter, map, reduce y el macro ->> para resumir pedidos de una tienda en Clojure."
+lang: clojure
+level: principiante
+estimated_minutes: 20
+author: Mario García Valdez
+license: CC BY-SA 4.0
+tags:
+  - clojure
+  - funcional
+  - colecciones
+  - mapas
+learning_objectives:
+  - "Acceder a llaves en mapas inmutables de Clojure usando keywords como funciones."
+  - "Componer transformaciones de colecciones con filter, map, reduce y el macro ->>."
+  - "Manejar casos borde (colecciones vacías, cantidades no positivas y descuentos fuera de rango) sin mutar datos."
+status: draft
+version: "1.0"
+ai_generation:
+  used: true
+  mode: generated
+  human_reviewed: false
+  prompt_summary: "Actividad inicial de programación en Clojure (Babashka + clojure.test) para validar el worker sandbox-clojure."
