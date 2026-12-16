@@ -1,0 +1,38 @@
+schema_version: 1
+uri: /program/py-funcional-cartelera
+type: prog
+exercise_kind: practice
+title: "Reto integrador del cineclub"
+description: "Crea clausuras independientes para seleccionar películas y preparar carteleras ordenadas por puntaje."
+lang: python
+locale: es-MX
+level: intermedio
+estimated_minutes: 25
+tags: [python, programacion-funcional, clausuras, orden-superior, funciones-puras, ordenamiento]
+concepts: [clausuras, orden-superior, funciones-puras, ordenamiento]
+prerequisites: [funciones-puras, predicados, orden-superior, clausuras]
+learning_objectives:
+  - "Construir un predicado que conserve dos límites inclusivos."
+  - "Devolver una función reutilizable que seleccione, ordene y presente películas sin modificar el catálogo."
+version: "1.0"
+status: draft
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "Se combina el patrón del multiplicador con el filtrado y el ordenamiento de películas para preparar carteleras independientes."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, instructions, hints, initial_code, correct_code, unit_test]
+  human_reviewed: false
+  prompt_summary: "Crear un reto en Python que combine funciones puras, orden superior y clausuras para generar carteleras de un cineclub."

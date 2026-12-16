@@ -1,0 +1,91 @@
+schema_version: 1
+uri: /quiz/py-funcional-quiz
+type: quiz
+title: "¿Qué recibe y qué devuelve la función?"
+description: "Comprueba cómo influyen la mutación, los iteradores y el entorno de una clausura. Necesitas al menos tres aciertos de cuatro."
+lang: python
+locale: es-MX
+level: intermedio
+estimated_minutes: 6
+tags: [python, programacion-funcional, funciones-puras, orden-superior, clausuras]
+concepts: [funciones-puras, orden-superior, clausuras]
+prerequisites: [funciones-puras, map, filter, clausuras]
+learning_objectives:
+  - "Reconocer efectos secundarios y predecir el resultado de combinar funciones."
+  - "Identificar el valor que conserva cada clausura."
+version: "1.0"
+status: draft
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "Las preguntas aplican los ejemplos de ordenamiento, filtrado y multiplicación del capítulo."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, questions]
+  human_reviewed: false
+  prompt_summary: "Adaptar el capítulo de programación funcional a un cuestionario sobre pureza, orden superior y clausuras en Python."
+satisfied_at_least: 3
+questions:
+  - id: 1
+    question: "Una función recibe una lista de enteros, ejecuta datos.sort() y devuelve sum(datos). ¿Qué impide considerarla pura para cualquier lista de entrada?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "La suma depende del orden de los enteros."
+      - "Quien llamó a la función puede observar un cambio en el orden de su lista."
+      - "La función devuelve un entero aunque recibió una lista."
+      - "La variable datos deja de existir al terminar la llamada."
+    answer: [0, 1, 0, 0]
+    hints:
+      - "Imagina que vuelves a consultar la lista [3, 1] después de la llamada."
+    answer_text:
+      - "La suma sigue siendo 4, pero sort cambia [3, 1] a [1, 3]. Sustituir la llamada por 4 eliminaría ese efecto."
+  - id: 2
+    question: "Si cubo(x) devuelve x ** 3, ¿qué expresiones devuelven la lista [1, 8]? Selecciona todas las correctas."
+    interaction: choiceInteraction
+    type: multi
+    options:
+      - "list(map(cubo, [1, 2]))"
+      - "list(filter(cubo, [1, 2]))"
+      - "[cubo(x) for x in [1, 2]]"
+      - "list(map(cubo(2), [1, 2]))"
+    answer: [1, 0, 1, 0]
+    hints:
+      - "Revisa si se conserva cada elemento original o se usa el valor que devuelve cubo."
+    answer_text:
+      - "Tanto map con cubo como la comprensión calculan los dos cubos. filter conserva 1 y 2 porque ambos cubos son distintos de cero. El entero 8 que devuelve cubo(2) no se puede invocar."
+  - id: 3
+    question: "Se ejecuta it = filter(lambda x: x >= 0, [-2, 0, 3]) y luego list(it). ¿Qué devuelve una segunda llamada a list(it)?"
+    interaction: simpleChoice
+    type: radio
+    options:
+      - "[0, 3]"
+      - "[3]"
+      - "[]"
+      - "[-2, 0, 3]"
+    answer: [0, 0, 1, 0]
+    hints:
+      - "Las dos llamadas reciben el mismo iterador. ¿En qué posición quedó tras la primera?"
+    answer_text:
+      - "La primera llamada reúne 0 y 3 y agota el iterador. La segunda ya no encuentra elementos."
+  - id: 4
+    question: "La función clausura(factor) devuelve una función que multiplica su argumento por factor. Si ejecutas a = clausura(7) y luego b = clausura(2), ¿cuánto vale a(5) + b(1)? Escribe solo el entero."
+    interaction: textEntryInteraction
+    type: str
+    answer: "37"
+    hints:
+      - "Anota por separado el factor de a y el de b antes de hacer la suma."
+    answer_text:
+      - "37"
+      - "37 porque cada llamada conserva su propio factor y se suman 7 × 5 y 2 × 1."

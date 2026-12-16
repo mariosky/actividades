@@ -1,0 +1,38 @@
+schema_version: 1
+uri: /program/py-funcional-consultas
+type: prog
+exercise_kind: practice
+title: "Consultas con funciones como argumentos"
+description: "Separa la decisión de qué películas incluir de la elección de los datos que vas a mostrar."
+lang: python
+locale: es-MX
+level: intermedio
+estimated_minutes: 20
+tags: [python, programacion-funcional, orden-superior, predicados, filter, map]
+concepts: [orden-superior, predicados, filter, map]
+prerequisites: [orden-superior, listas, tuplas]
+learning_objectives:
+  - "Recibir un predicado para seleccionar películas."
+  - "Aplicar una transformación únicamente a los registros seleccionados."
+version: "1.0"
+status: draft
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "Se generaliza la consulta de títulos posteriores a 2023 para admitir funciones proporcionadas por quien llama."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, instructions, hints, initial_code, correct_code, unit_test]
+  human_reviewed: false
+  prompt_summary: "Adaptar el capítulo de programación funcional a un ejercicio evaluado sobre consultas con funciones como argumentos en Python."

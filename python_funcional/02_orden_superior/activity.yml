@@ -1,0 +1,38 @@
+schema_version: 1
+uri: /activity/py-funcional-orden-superior
+type: text
+title: "Funciones de orden superior y clausuras"
+description: "Pasa funciones como argumentos, combina filter y map y crea funciones que conservan sus propios parámetros."
+lang: python
+locale: es-MX
+level: intermedio
+estimated_minutes: 12
+tags: [python, programacion-funcional, orden-superior, lambda, map, filter, clausuras]
+concepts: [orden-superior, lambda, map, filter, clausuras]
+prerequisites: [funciones, funciones-puras, tuplas]
+learning_objectives:
+  - "Distinguir una función del resultado de invocarla."
+  - "Seguir la selección y la transformación de registros en un iterador."
+  - "Explicar por qué dos clausuras pueden conservar valores distintos."
+version: "1.0"
+status: draft
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "Se adaptan llama_funcion, la consulta de películas y el multiplicador para explicar el entorno léxico."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, content]
+  human_reviewed: false
+  prompt_summary: "Adaptar el capítulo de programación funcional a una lectura sobre funciones de orden superior y clausuras en Python."

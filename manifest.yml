@@ -1,0 +1,11 @@
+schema_version: 1
+name: "AulaCode — Biblioteca de Actividades y Rutas"
+collections:
+  - "."
+  - exercism_spanish
+  - python_secuencias
+  - python_funcional
+  - csharp_constructores
+  - elixir_pattern_matching
+  - erlang_pattern_matching
+routes_dir: rutas

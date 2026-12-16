@@ -1,0 +1,102 @@
+schema_version: 1
+slug: python-funcional
+uri: /activity/python-funcional
+title: "Programación funcional en Python: funciones puras, orden superior y clausuras"
+description: "Prepara la cartelera de un cineclub en Python. Ajusta puntajes sin alterar el catálogo, pasa funciones como argumentos y crea consultas que conservan sus propios criterios."
+level: intermedio
+lang: python
+locale: es-MX
+status: draft
+tags: [python, programacion-funcional, funciones-puras, orden-superior, clausuras, ruta]
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "Se adaptan los ejemplos de suma, películas y multiplicadores a dos lecturas, un cuestionario, dos prácticas y un reto."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, route_structure, activities]
+  human_reviewed: false
+  prompt_summary: "Diseñar una ruta de tres módulos sobre funciones puras, orden superior y clausuras en Python a partir de funcional.rst."
+rollup_rule: "completed IF All completed"
+modules:
+  - id: mod-1-fundamentos
+    uri: /activity/python-funcional-mod-1-fundamentos
+    name: "Módulo 1: Fundamentos"
+    rollup_rule: "completed IF All completed"
+    items:
+      - uri: /activity/py-funcional-pureza
+        name: "Lectura: Funciones puras y efectos secundarios"
+        choice_exit: true
+      - uri: /activity/py-funcional-orden-superior
+        name: "Lectura: Funciones de orden superior y clausuras"
+        choice_exit: true
+      - uri: /quiz/py-funcional-quiz
+        name: "Quiz: ¿Qué recibe y qué devuelve la función?"
+        choice_exit: false
+        rules:
+          mode: all
+          conditions:
+            - scope: activity
+              uri: /activity/py-funcional-pureza
+              field: progress_status
+              operator: "=="
+              value: completed
+            - scope: activity
+              uri: /activity/py-funcional-orden-superior
+              field: progress_status
+              operator: "=="
+              value: completed
+          then: enabled
+          else: disabled
+
+  - id: mod-2-practica
+    uri: /activity/python-funcional-mod-2-practica
+    name: "Módulo 2: Práctica guiada"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/python-funcional-mod-1-fundamentos
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/py-funcional-puntajes
+        name: "Ejercicio 1: Ajuste de puntajes sin modificar el catálogo"
+        choice_exit: false
+      - uri: /program/py-funcional-consultas
+        name: "Ejercicio 2: Consultas con funciones como argumentos"
+        choice_exit: false
+
+  - id: mod-3-reto
+    uri: /activity/python-funcional-mod-3-reto
+    name: "Módulo 3: Reto integrador"
+    rollup_rule: "completed IF All completed"
+    rules:
+      mode: all
+      conditions:
+        - scope: activity
+          uri: /activity/python-funcional-mod-2-practica
+          field: progress_status
+          operator: "=="
+          value: completed
+      then: enabled
+      else: disabled
+    items:
+      - uri: /program/py-funcional-cartelera
+        name: "Reto: Carteleras del cineclub con clausuras"
+        choice_exit: false

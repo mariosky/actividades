@@ -1,0 +1,37 @@
+schema_version: 1
+uri: /activity/py-funcional-pureza
+type: text
+title: "Funciones puras y efectos secundarios"
+description: "Analiza qué cambia al calcular una suma, ajustar un puntaje y ordenar un catálogo de películas."
+lang: python
+locale: es-MX
+level: intermedio
+estimated_minutes: 10
+tags: [python, programacion-funcional, funciones-puras, transparencia-referencial, mutabilidad]
+concepts: [funciones-puras, transparencia-referencial, mutabilidad]
+prerequisites: [funciones, listas, tuplas]
+learning_objectives:
+  - "Distinguir un cambio local de un efecto secundario observable."
+  - "Predecir qué ocurre con la lista original al ordenar sus elementos."
+version: "1.0"
+status: draft
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "Se adaptan la suma de enteros y el catálogo de películas para distinguir el resultado de una función de sus efectos."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, content]
+  human_reviewed: false
+  prompt_summary: "Adaptar el capítulo de programación funcional a una lectura sobre funciones puras y efectos secundarios en Python."

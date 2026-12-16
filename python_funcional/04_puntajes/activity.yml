@@ -1,0 +1,38 @@
+schema_version: 1
+uri: /program/py-funcional-puntajes
+type: prog
+exercise_kind: practice
+title: "Ajuste de puntajes sin modificar el catálogo"
+description: "Aplica una corrección a los puntajes de las películas y conserva los datos originales para compararlos."
+lang: python
+locale: es-MX
+level: intermedio
+estimated_minutes: 15
+tags: [python, programacion-funcional, funciones-puras, inmutabilidad, comprensiones]
+concepts: [funciones-puras, inmutabilidad, comprensiones]
+prerequisites: [funciones-puras, listas, tuplas]
+learning_objectives:
+  - "Acotar un puntaje después de aplicar un cambio entero."
+  - "Construir una lista nueva sin modificar los registros de entrada."
+version: "1.0"
+status: draft
+author:
+  name: José Mario García Valdez
+  role: source-author
+contributors:
+  - name: Codex
+    role: ai-assistant
+    provider: OpenAI
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+source: "José Mario García Valdez, Python para estudiantes de computación, capítulo «Programación Funcional»."
+adaptation:
+  adapted_from: "python-book/docs-src/source/funcional.rst"
+  adapted_by: "Codex (OpenAI)"
+  notes: "El catálogo del capítulo se reduce a tres campos y se añade una corrección acotada de puntajes."
+ai_generation:
+  used: true
+  mode: generated
+  generated_parts: [metadata, instructions, hints, initial_code, correct_code, unit_test]
+  human_reviewed: false
+  prompt_summary: "Adaptar el capítulo de programación funcional a un ejercicio evaluado sobre ajuste de puntajes sin modificar el catálogo en Python."
