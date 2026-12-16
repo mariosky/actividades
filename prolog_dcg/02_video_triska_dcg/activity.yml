@@ -1,0 +1,32 @@
+schema_version: 1
+uri: /video/prolog-dcg-triska
+type: video
+title: "Video: Definite Clause Grammars (DCGs) — The Power of Prolog"
+description: "Video de Markus Triska (The Power of Prolog) sobre Gramáticas de Cláusulas Definidas (DCGs) en Prolog moderno, acompañado de guía de estudio y práctica en Scryer Prolog."
+lang: prolog
+level: intermedio
+estimated_minutes: 25
+author: Markus Triska
+license: Licencia estándar de YouTube
+youtube_id: CvLsVfq6cks
+url: https://www.youtube.com/watch?v=CvLsVfq6cks
+tags:
+  - prolog
+  - scryer-prolog
+  - dcg
+  - declarativo
+learning_objectives:
+  - "Comprender por qué las DCGs son la herramienta idiomática para describir y procesar listas en Prolog."
+  - "Relacionar los conceptos presentados por Markus Triska con pruebas prácticas usando phrase/2 y length/2 en Scryer Prolog."
+status: draft
+version: "1.0"
+source:
+  title: "Definite Clause Grammars (DCGs) — The Power of Prolog"
+  url: "https://www.youtube.com/watch?v=CvLsVfq6cks"
+  author: "Markus Triska"
+adaptation: "Guía de estudio en español y sugerencias de práctica interactiva en terminal con Scryer Prolog por Mario García Valdez."
+ai_generation:
+  used: true
+  mode: draft-assisted
+  human_reviewed: false
+  prompt_summary: "Actividad de video con el episodio de DCGs de Markus Triska y guía de estudio en español para Scryer Prolog."

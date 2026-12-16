@@ -1,0 +1,30 @@
+schema_version: 1
+uri: /activity/prolog-dcg-scryer
+type: text
+title: "Gramáticas de Cláusulas Definidas (DCGs) en Scryer Prolog"
+description: "Aprende a describir, reconocer y generar listas y lenguajes infinitos con DCGs (-->), phrase/2, length/2 y CLP(Z) en Scryer Prolog."
+lang: prolog
+level: intermedio
+estimated_minutes: 25
+author: Mario García Valdez
+license: CC BY-SA 4.0
+tags:
+  - prolog
+  - scryer-prolog
+  - dcg
+  - declarativo
+learning_objectives:
+  - "Escribir reglas de Gramáticas de Cláusulas Definidas (DCG) con --> y evaluarlas mediante phrase/2 y phrase/3 en Scryer Prolog."
+  - "Distinguir entre reconocer una cadena, generar infinitas cadenas válidas y enumerarlas de forma justa acotando con length/2."
+  - "Evitar la recursión por la izquierda y pasar estado declarativo usando argumentos y metas { ... } con library(clpz)."
+status: draft
+version: "1.0"
+source:
+  title: "The Power of Prolog — Definite Clause Grammars (DCGs)"
+  url: "https://www.metalevel.at/prolog/dcg"
+  author: "Markus Triska"
+ai_generation:
+  used: true
+  mode: generated
+  human_reviewed: false
+  prompt_summary: "Lectura y práctica guiada en terminal con Scryer Prolog sobre DCGs, generación infinita y uso bidireccional con CLP(Z)."

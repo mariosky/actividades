@@ -9,4 +9,5 @@ collections:
   - elixir_pattern_matching
   - erlang_pattern_matching
   - clojure_colecciones
+  - prolog_dcg
 routes_dir: rutas
