@@ -24,3 +24,39 @@ ai_generation:
   mode: generated
   human_reviewed: false
   prompt_summary: "Actividad inicial de programación en Clojure (Babashka + clojure.test) para validar el worker sandbox-clojure."
+
+steps:
+- id: subtotal-item
+  title: subtotal-item
+  tests:
+  - subtotal-item-positivo
+  - subtotal-item-no-positivo
+- id: filtrar-por-categoria
+  title: filtrar-por-categoria
+  tests:
+  - filtrar-categoria-existente
+  - filtrar-categoria-ausente
+- id: resumen-pedido
+  title: resumen-pedido
+  tests:
+  - resumen-pedido-con-descuento
+  - resumen-pedido-casos-borde
+test_cases:
+  subtotal-item-positivo:
+    step_id: subtotal-item
+    call: (subtotal-item {:nombre "Pluma" :precio 12.5 :cantidad 4 :categoria :papeleria})
+  subtotal-item-no-positivo:
+    step_id: subtotal-item
+    call: (subtotal-item {:nombre "Goma" :precio 8.0 :cantidad 0 :categoria :papeleria})
+  filtrar-categoria-existente:
+    step_id: filtrar-por-categoria
+    call: (filtrar-por-categoria pedido :papeleria)
+  filtrar-categoria-ausente:
+    step_id: filtrar-por-categoria
+    call: (filtrar-por-categoria pedido :libros)
+  resumen-pedido-con-descuento:
+    step_id: resumen-pedido
+    call: (resumen-pedido pedido 10)
+  resumen-pedido-casos-borde:
+    step_id: resumen-pedido
+    call: (resumen-pedido [] 15)

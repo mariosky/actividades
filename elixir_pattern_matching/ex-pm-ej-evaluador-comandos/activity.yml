@@ -46,3 +46,18 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio integrador de pattern matching con mapas, tuplas, guardas y recursión en Elixir (es-MX)."
+
+steps:
+- id: aplicar
+  title: Aplicar un comando individual en aplicar/2
+  tests:
+  - depositar-suma-al-saldo-y-conserva-el-resto-de-campos
+  - retirar-descuenta-cuando-hay-fondos-suficientes
+  - retirar-rechaza-cuando-no-hay-fondos-suficientes
+  - rechaza-montos-cero-o-negativos-en-dep-sito-y-retiro
+  - cuenta-inactiva-rechaza-cualquier-comando
+- id: aplicar-todos
+  title: Procesar una lista de comandos en aplicar_todos/2
+  tests:
+  - aplicar-todos-2-ejecuta-una-secuencia-v-lida-de-comandos
+  - aplicar-todos-2-se-detiene-inmediatamente-en-el-primer-error

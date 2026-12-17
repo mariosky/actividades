@@ -36,3 +36,44 @@ ai_generation:
   generated_parts: [metadata, instructions, hints, initial_code, correct_code, unit_test]
   human_reviewed: false
   prompt_summary: "Adaptar el capítulo de programación funcional a un ejercicio evaluado sobre consultas con funciones como argumentos en Python."
+
+steps:
+- id: seleccionar
+  title: Selecciona los registros
+  tests:
+  - test_seleccion_por_anio
+  - test_predicado_distinto
+  - test_seleccion_vacia
+  - test_seleccion_independiente
+- id: consultar
+  title: Elige qué dato devolver
+  tests:
+  - test_consulta
+  - test_valores_falsos
+  - test_consulta_vacia
+  - test_llamadas
+test_cases:
+  test_seleccion_por_anio:
+    step_id: seleccionar
+    call: 'seleccionar(datos, lambda p: p[1] > 2023)'
+  test_predicado_distinto:
+    step_id: seleccionar
+    call: 'seleccionar(datos, lambda p: p[0].startswith("S"))'
+  test_seleccion_vacia:
+    step_id: seleccionar
+    call: 'seleccionar([], lambda p: True)'
+  test_seleccion_independiente:
+    step_id: seleccionar
+    call: 'seleccionar(datos, lambda p: True)'
+  test_consulta:
+    step_id: consultar
+    call: 'consultar(datos, lambda p: p[2] >= 80, lambda p: p[1])'
+  test_valores_falsos:
+    step_id: consultar
+    call: 'consultar(datos, lambda p: True, lambda p: p[2])'
+  test_consulta_vacia:
+    step_id: consultar
+    call: 'consultar([], lambda p: True, lambda p: p[0])'
+  test_llamadas:
+    step_id: consultar
+    call: consultar(datos, acepta, extraer)

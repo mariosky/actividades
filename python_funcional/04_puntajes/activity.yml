@@ -36,3 +36,48 @@ ai_generation:
   generated_parts: [metadata, instructions, hints, initial_code, correct_code, unit_test]
   human_reviewed: false
   prompt_summary: "Adaptar el capítulo de programación funcional a un ejercicio evaluado sobre ajuste de puntajes sin modificar el catálogo en Python."
+
+steps:
+- id: ajustar-puntaje
+  title: Ajusta un puntaje
+  tests:
+  - test_cambio_positivo
+  - test_cambio_negativo
+  - test_limite_superior
+  - test_limite_inferior
+  - test_extremos
+- id: ajustar-catalogo
+  title: Construye el catálogo corregido
+  tests:
+  - test_catalogo_vacio
+  - test_orden_y_duplicados
+  - test_independencia
+  - test_lista_nueva
+test_cases:
+  test_cambio_positivo:
+    step_id: ajustar-puntaje
+    call: ajustar_puntaje(71, 4)
+  test_cambio_negativo:
+    step_id: ajustar-puntaje
+    call: ajustar_puntaje(80, -12)
+  test_limite_superior:
+    step_id: ajustar-puntaje
+    call: ajustar_puntaje(98, 500)
+  test_limite_inferior:
+    step_id: ajustar-puntaje
+    call: ajustar_puntaje(3, -10)
+  test_extremos:
+    step_id: ajustar-puntaje
+    call: ajustar_puntaje(0, 0)
+  test_catalogo_vacio:
+    step_id: ajustar-catalogo
+    call: ajustar_catalogo([], 5)
+  test_orden_y_duplicados:
+    step_id: ajustar-catalogo
+    call: ajustar_catalogo(datos, 5)
+  test_independencia:
+    step_id: ajustar-catalogo
+    call: ajustar_catalogo(datos, -4)
+  test_lista_nueva:
+    step_id: ajustar-catalogo
+    call: ajustar_catalogo(datos, 0)

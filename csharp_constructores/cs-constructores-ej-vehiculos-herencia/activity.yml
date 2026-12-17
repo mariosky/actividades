@@ -45,3 +45,40 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio integrador de constructores con herencia (: base y : this) en C# (es-MX)."
+
+steps:
+- id: clase-vehiculo
+  title: Clase base Vehiculo
+  tests:
+  - Crea_vehiculo_valido_y_formatea_descripcion
+  - Vehiculo_rechaza_marca_modelo_o_anio_invalidos
+- id: clase-auto-electrico
+  title: 'Clase derivada AutoElectrico : Vehiculo'
+  tests:
+  - AutoElectrico_inicializa_base_y_autonomia
+  - AutoElectrico_sobrecarga_usa_autonomia_por_defecto_400
+  - AutoElectrico_hereda_validaciones_de_vehiculo
+  - AutoElectrico_rechaza_autonomia_cero_o_negativa
+  - Polimorfismo_invoca_descripcion_sobrescrita
+test_cases:
+  Crea_vehiculo_valido_y_formatea_descripcion:
+    step_id: clase-vehiculo
+    call: new Vehiculo("Toyota", "Corolla", 2023).Descripcion()
+  Vehiculo_rechaza_marca_modelo_o_anio_invalidos:
+    step_id: clase-vehiculo
+    call: new Vehiculo("", "Corolla", 2023)
+  AutoElectrico_inicializa_base_y_autonomia:
+    step_id: clase-auto-electrico
+    call: new AutoElectrico("BYD", "Dolphin", 2024, 427)
+  AutoElectrico_sobrecarga_usa_autonomia_por_defecto_400:
+    step_id: clase-auto-electrico
+    call: new AutoElectrico("Nissan", "Leaf", 2024)
+  AutoElectrico_hereda_validaciones_de_vehiculo:
+    step_id: clase-auto-electrico
+    call: new AutoElectrico("", "Leaf", 2024, 400)
+  AutoElectrico_rechaza_autonomia_cero_o_negativa:
+    step_id: clase-auto-electrico
+    call: new AutoElectrico("Nissan", "Leaf", 2024, 0)
+  Polimorfismo_invoca_descripcion_sobrescrita:
+    step_id: clase-auto-electrico
+    call: ((Vehiculo)auto).Descripcion()

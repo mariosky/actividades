@@ -1,14 +1,14 @@
-## Pista 1: Retorno de tupla
+## Pista 1 [resumen-puntajes]: Retorno de tupla
 En `resumen_puntajes`, puedes calcular el promedio con `round(sum(puntajes) / len(puntajes), 2)` y devolver directamente `(min(puntajes), max(puntajes), promedio)`.
 
-## Pista 2: Desempaquetado extendido con `*`
+## Pista 2 [intercambiar-extremos]: Desempaquetado extendido con `*`
 Cuando la secuencia tiene al menos 2 elementos, el desempaquetado con `*` resuelve el intercambio en dos líneas:
 ```python
 primero, *medio, ultimo = secuencia
 return (ultimo, *medio, primero)
 ```
 
-## Pista 3: Desempaquetar coordenadas
+## Pista 3 [distancia-manhattan]: Desempaquetar coordenadas
 En `distancia_manhattan(p1, p2)`, desempaqueta las tuplas directamente:
 ```python
 x1, y1 = p1

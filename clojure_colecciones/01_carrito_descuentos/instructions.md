@@ -9,11 +9,9 @@ En este ejercicio vas a implementar un pequeño módulo en el espacio de nombres
  :categoria :papeleria}
 ```
 
-## Tareas
-
 Implementa las siguientes tres funciones en el namespace `pedidos.resumen`:
 
-### 1. `subtotal-item`
+## 1. `subtotal-item`
 
 Recibe un mapa `item` y devuelve el producto de `:precio` por `:cantidad`.
 
@@ -27,7 +25,7 @@ Recibe un mapa `item` y devuelve el producto de `:precio` por `:cantidad`.
 ;; => 0
 ```
 
-### 2. `filtrar-por-categoria`
+## 2. `filtrar-por-categoria`
 
 Recibe una colección `items` y un keyword `categoria`. Devuelve un **vector** con únicamente los artículos cuya `:categoria` coincida con `categoria`, conservando su orden original.
 
@@ -45,7 +43,7 @@ Recibe una colección `items` y un keyword `categoria`. Devuelve un **vector** c
 ;; => []
 ```
 
-### 3. `resumen-pedido`
+## 3. `resumen-pedido`
 
 Recibe una colección `items` y un número `porcentaje-descuento`, y devuelve un mapa con tres llaves:
 

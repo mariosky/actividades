@@ -43,3 +43,20 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio de listas [H | T] y recursión con guardas en Erlang paralelo al de Elixir (es-MX)."
+
+steps:
+- id: primero
+  title: Primer elemento seguro en primero/1
+  tests:
+  - primero-1-devuelve-vacia-para-lista-vac-a
+  - primero-1-devuelve-ok-h-para-listas-no-vac-as
+- id: longitud
+  title: Longitud recursiva en longitud/1
+  tests:
+  - longitud-1-cuenta-correctamente-lista-vac-a-y-con-elementos
+- id: sumar-pares
+  title: Sumar solo números pares en sumar_pares/1
+  tests:
+  - sumar-pares-1-suma-solo-los-elementos-pares
+  - sumar-pares-1-devuelve-0-en-listas-vac-as-o-sin-pares
+  - sumar-pares-1-maneja-enteros-negativos-pares

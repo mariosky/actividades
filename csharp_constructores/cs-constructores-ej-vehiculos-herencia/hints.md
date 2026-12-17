@@ -1,4 +1,4 @@
-## Pista 1: Invocar primero a `base(...)`
+## Pista 1 [clase-auto-electrico]: Invocar primero a `base(...)`
 En `AutoElectrico`, el constructor principal delega la validación de `marca`, `modelo` y `anio` a `Vehiculo`:
 ```csharp
 public AutoElectrico(string marca, string modelo, int anio, int autonomiaKm)
@@ -10,7 +10,7 @@ public AutoElectrico(string marca, string modelo, int anio, int autonomiaKm)
 }
 ```
 
-## Pista 2: Encadenar la sobrecarga con `: this(...)`
+## Pista 2 [clase-auto-electrico]: Encadenar la sobrecarga con `: this(...)`
 ```csharp
 public AutoElectrico(string marca, string modelo, int anio)
     : this(marca, modelo, anio, 400)
@@ -18,5 +18,5 @@ public AutoElectrico(string marca, string modelo, int anio)
 }
 ```
 
-## Pista 3: Reutilizar `base.Descripcion()`
+## Pista 3 [clase-auto-electrico]: Reutilizar `base.Descripcion()`
 En `AutoElectrico.Descripcion()`, llama a `base.Descripcion()` y agrega `$" - {AutonomiaKm} km"`.

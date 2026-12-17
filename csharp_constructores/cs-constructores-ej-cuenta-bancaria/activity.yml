@@ -43,3 +43,39 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio de constructores con validación y : this(...) en C# (es-MX)."
+
+steps:
+- id: constructor-principal
+  title: Constructor principal con validación
+  tests:
+  - Crea_cuenta_con_titular_y_saldo_inicial
+  - Rechaza_titular_vacio_o_espacios
+  - Rechaza_saldo_inicial_negativo
+- id: sobrecarga-saldo-cero
+  title: Sobrecarga con saldo inicial en cero
+  tests:
+  - Crea_cuenta_con_saldo_cero_usando_sobrecarga
+- id: depositar
+  title: Método Depositar
+  tests:
+  - Depositar_incrementa_el_saldo
+  - Depositar_rechaza_monto_cero_o_negativo
+test_cases:
+  Crea_cuenta_con_titular_y_saldo_inicial:
+    step_id: constructor-principal
+    call: new CuentaBancaria("Ana López", 500m)
+  Rechaza_titular_vacio_o_espacios:
+    step_id: constructor-principal
+    call: new CuentaBancaria("   ", 100m)
+  Rechaza_saldo_inicial_negativo:
+    step_id: constructor-principal
+    call: new CuentaBancaria("Ana", -10m)
+  Crea_cuenta_con_saldo_cero_usando_sobrecarga:
+    step_id: sobrecarga-saldo-cero
+    call: new CuentaBancaria("Carlos")
+  Depositar_incrementa_el_saldo:
+    step_id: depositar
+    call: cuenta.Depositar(250m)
+  Depositar_rechaza_monto_cero_o_negativo:
+    step_id: depositar
+    call: cuenta.Depositar(0m)

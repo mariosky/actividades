@@ -42,3 +42,20 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio de tuplas etiquetadas y cláusulas en Erlang paralelo al de Elixir (es-MX)."
+
+steps:
+- id: mensaje
+  title: Formatear mensajes con mensaje/1
+  tests:
+  - mensaje-1-formatea-respuestas-exitosas-ok-valor
+  - mensaje-1-maneja-el-caso-espec-fico-no-encontrado
+  - mensaje-1-formatea-otros-motivos-de-error
+- id: extraer
+  title: Extraer con valor por defecto en extraer/2
+  tests:
+  - extraer-2-devuelve-el-valor-cuando-es-ok-valor
+  - extraer-2-devuelve-el-valor-por-defecto-cuando-es-error
+- id: mismo-valor
+  title: Comparar con patrón en mismo_valor/2
+  tests:
+  - mismo-valor-2-compara-correctamente-valores-iguales-y-distintos

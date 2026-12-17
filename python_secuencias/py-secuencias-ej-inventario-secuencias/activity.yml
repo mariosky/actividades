@@ -45,3 +45,39 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio integrador de listas de tuplas en Python (es-MX)."
+
+steps:
+- id: valor-total
+  title: Calcula el valor total del inventario
+  tests:
+  - test_valor_total_basico
+  - test_valor_total_vacio_y_decimales
+- id: productos-agotados
+  title: Lista los productos agotados
+  tests:
+  - test_productos_agotados
+- id: actualizar-stock
+  title: Actualiza el stock sin mutar el inventario original
+  tests:
+  - test_actualizar_stock_incremento_sin_mutar
+  - test_actualizar_stock_no_baja_de_cero
+  - test_actualizar_stock_producto_inexistente
+test_cases:
+  test_valor_total_basico:
+    step_id: valor-total
+    call: valor_total(inventario)
+  test_valor_total_vacio_y_decimales:
+    step_id: valor-total
+    call: valor_total([])
+  test_productos_agotados:
+    step_id: productos-agotados
+    call: productos_agotados(inventario)
+  test_actualizar_stock_incremento_sin_mutar:
+    step_id: actualizar-stock
+    call: actualizar_stock(inventario, "Mouse", 5)
+  test_actualizar_stock_no_baja_de_cero:
+    step_id: actualizar-stock
+    call: actualizar_stock(inventario, "Teclado", -50)
+  test_actualizar_stock_producto_inexistente:
+    step_id: actualizar-stock
+    call: actualizar_stock(inventario, "Webcam", 3)

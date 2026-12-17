@@ -118,6 +118,41 @@ def validate_activity(folder: Path) -> tuple[list[str], list[str], dict[str, Any
         for req in ('instructions', 'initial_code', 'correct_code', 'unit_test'):
             if not _has_file(folder, req):
                 errors.append(f"{folder}: actividad 'prog' requiere '{req}.*'.")
+        steps = raw.get('steps')
+        declared_step_ids: set[str] = set()
+        if steps is not None:
+            if not isinstance(steps, list):
+                errors.append(f"{yml}: 'steps' debe ser una lista.")
+            else:
+                for idx, st in enumerate(steps, start=1):
+                    if not isinstance(st, dict):
+                        errors.append(f"{yml}: steps[{idx}] debe ser un objeto.")
+                        continue
+                    sid = str(st.get('id') or '').strip()
+                    stitle = str(st.get('title') or '').strip()
+                    if not sid:
+                        errors.append(f"{yml}: steps[{idx}] requiere 'id'.")
+                    elif sid in declared_step_ids:
+                        errors.append(f"{yml}: steps[{idx}].id='{sid}' duplicado.")
+                    else:
+                        declared_step_ids.add(sid)
+                    if not stitle:
+                        errors.append(f"{yml}: steps[{idx}] requiere 'title'.")
+                    stests = st.get('tests')
+                    if stests is not None and not isinstance(stests, list):
+                        errors.append(f"{yml}: steps[{idx}].tests debe ser una lista.")
+        test_cases = raw.get('test_cases')
+        if test_cases is not None:
+            if not isinstance(test_cases, dict):
+                errors.append(f"{yml}: 'test_cases' debe ser un mapeo.")
+            else:
+                for tc_id, tc_meta in test_cases.items():
+                    if not isinstance(tc_meta, dict):
+                        errors.append(f"{yml}: test_cases['{tc_id}'] debe ser un objeto.")
+                        continue
+                    tc_step = str(tc_meta.get('step_id') or '').strip()
+                    if tc_step and declared_step_ids and tc_step not in declared_step_ids:
+                        errors.append(f"{yml}: test_cases['{tc_id}'].step_id='{tc_step}' no existe en 'steps'.")
     elif act_type == 'quiz':
         qs = raw.get('questions')
         if not isinstance(qs, list) or not qs:

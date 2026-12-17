@@ -42,3 +42,39 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio de tuplas, retorno múltiple y desempaquetado en Python (es-MX)."
+
+steps:
+- id: resumen-puntajes
+  title: Resumen estadístico como tupla
+  tests:
+  - test_resumen_puntajes_basico
+  - test_resumen_puntajes_redondeo
+- id: intercambiar-extremos
+  title: Intercambia extremos con desempaquetado
+  tests:
+  - test_intercambiar_extremos_lista_y_tupla
+  - test_intercambiar_extremos_casos_borde
+- id: distancia-manhattan
+  title: Distancia Manhattan entre dos coordenadas
+  tests:
+  - test_distancia_manhattan_positivas
+  - test_distancia_manhattan_negativas_y_cero
+test_cases:
+  test_resumen_puntajes_basico:
+    step_id: resumen-puntajes
+    call: resumen_puntajes([70, 85, 90, 100])
+  test_resumen_puntajes_redondeo:
+    step_id: resumen-puntajes
+    call: resumen_puntajes([70, 71, 71])
+  test_intercambiar_extremos_lista_y_tupla:
+    step_id: intercambiar-extremos
+    call: intercambiar_extremos([10, 20, 30, 40])
+  test_intercambiar_extremos_casos_borde:
+    step_id: intercambiar-extremos
+    call: intercambiar_extremos([5])
+  test_distancia_manhattan_positivas:
+    step_id: distancia-manhattan
+    call: distancia_manhattan((1, 2), (4, 6))
+  test_distancia_manhattan_negativas_y_cero:
+    step_id: distancia-manhattan
+    call: distancia_manhattan((-3, 5), (2, -1))

@@ -43,3 +43,39 @@ ai_generation:
     - unit_test
   human_reviewed: false
   prompt_summary: "Ejercicio de sobrecarga y encadenamiento de constructores con : this(...) en C# (es-MX)."
+
+steps:
+- id: constructor-principal
+  title: Constructor principal
+  tests:
+  - Constructor_principal_normaliza_campos
+  - Rechaza_sku_o_nombre_vacios
+  - Rechaza_precio_o_stock_negativos
+- id: sobrecargas-encadenadas
+  title: Sobrecargas encadenadas
+  tests:
+  - Sobrecarga_tres_parametros_asigna_stock_cero
+  - Sobrecarga_dos_parametros_asigna_precio_y_stock_cero
+- id: valor-inventario
+  title: Valor en inventario
+  tests:
+  - Calcula_valor_total_del_inventario
+test_cases:
+  Constructor_principal_normaliza_campos:
+    step_id: constructor-principal
+    call: new Producto(" kb-01 ", " Teclado ", 599.50m, 4)
+  Rechaza_sku_o_nombre_vacios:
+    step_id: constructor-principal
+    call: new Producto(" ", "Teclado", 100m, 1)
+  Rechaza_precio_o_stock_negativos:
+    step_id: constructor-principal
+    call: new Producto("KB-01", "Teclado", -1m, 1)
+  Sobrecarga_tres_parametros_asigna_stock_cero:
+    step_id: sobrecargas-encadenadas
+    call: new Producto("KB-01", "Teclado", 599.50m)
+  Sobrecarga_dos_parametros_asigna_precio_y_stock_cero:
+    step_id: sobrecargas-encadenadas
+    call: new Producto("KB-01", "Teclado")
+  Calcula_valor_total_del_inventario:
+    step_id: valor-inventario
+    call: producto.ValorTotalInventario()
