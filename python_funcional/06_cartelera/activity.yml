@@ -14,6 +14,64 @@ prerequisites: [funciones-puras, predicados, orden-superior, clausuras]
 learning_objectives:
   - "Construir un predicado que conserve dos límites inclusivos."
   - "Devolver una función reutilizable que seleccione, ordene y presente películas sin modificar el catálogo."
+steps:
+  - id: crear-criterio
+    title: "Crea el criterio de admisión"
+    tests:
+      - test_minimos
+      - test_rechazos
+      - test_criterios_independientes
+  - id: crear-cartelera
+    title: "Prepara una cartelera reutilizable"
+    tests:
+      - test_orden_estable
+      - test_predicado_libre
+      - test_presentacion
+      - test_sin_resultados
+      - test_reutilizacion
+      - test_pureza
+      - test_integracion
+test_cases:
+  test_minimos:
+    step_id: crear-criterio
+    title: "Incluye películas que alcanzan ambos mínimos"
+    call: 'crear_criterio(2020, 80)(("Sur", 2020, 80))'
+  test_rechazos:
+    step_id: crear-criterio
+    title: "Exige tanto el año mínimo como el puntaje mínimo"
+    call: 'crear_criterio(2020, 80)(("Mar", 2024, 79))'
+  test_criterios_independientes:
+    step_id: crear-criterio
+    title: "Conserva límites independientes entre dos criterios"
+    call: 'ciclo = crear_criterio(2020, 80); estrenos = crear_criterio(2025, 0)'
+  test_orden_estable:
+    step_id: crear-cartelera
+    title: "Ordena por puntaje descendente respetando empates y duplicados"
+    call: 'crear_cartelera(lambda p: True, lambda p: p[0])(datos)'
+  test_predicado_libre:
+    step_id: crear-cartelera
+    title: "Admite cualquier predicado y formato de salida"
+    call: 'crear_cartelera(lambda p: p[0][0] == "S", lambda p: (p[1], p[0]))(datos)'
+  test_presentacion:
+    step_id: crear-cartelera
+    title: "Aplica presentar solo a las admitidas y en el orden final"
+    call: 'crear_cartelera(lambda p: p[1] >= 2024, presentar)(datos)'
+  test_sin_resultados:
+    step_id: crear-cartelera
+    title: "Devuelve lista vacía sin películas o sin coincidencias"
+    call: 'crear_cartelera(lambda p: False, lambda p: p[0])([])'
+  test_reutilizacion:
+    step_id: crear-cartelera
+    title: "Procesa catálogos sucesivos sin acumular resultados"
+    call: 'cartelera([("Sol", 2025, 0)]); cartelera([("Norte", 2021, 87)])'
+  test_pureza:
+    step_id: crear-cartelera
+    title: "No muta el catálogo y entrega listas independientes"
+    call: 'cartelera(datos)'
+  test_integracion:
+    step_id: crear-cartelera
+    title: "Combina ambas fábricas manteniendo carteleras independientes"
+    call: 'crear_cartelera(crear_criterio(2020, 80), lambda p: p[0])(datos)'
 version: "1.0"
 status: draft
 author:

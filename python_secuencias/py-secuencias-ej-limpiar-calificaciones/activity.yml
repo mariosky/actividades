@@ -22,6 +22,52 @@ prerequisites:
 learning_objectives:
   - Filtrar y transformar listas sin mutar la lista de entrada.
   - Obtener los N mejores elementos combinando sorted() y slicing.
+steps:
+  - id: filtrar-aprobadas
+    title: "Filtra calificaciones aprobatorias"
+    tests:
+      - test_filtrar_aprobadas_por_defecto
+      - test_filtrar_aprobadas_minima_personalizada
+  - id: agregar-bono
+    title: "Aplica puntos extra con tope en 100"
+    tests:
+      - test_agregar_bono_con_tope
+      - test_agregar_bono_negativo_con_piso
+  - id: top-n
+    title: "Obtén las N mejores calificaciones"
+    tests:
+      - test_top_n_basico_sin_mutar
+      - test_top_n_mayor_que_longitud
+      - test_top_n_cero_o_negativo
+test_cases:
+  test_filtrar_aprobadas_por_defecto:
+    step_id: filtrar-aprobadas
+    title: "Filtra calificaciones mayores o iguales a 70 conservando el orden"
+    call: "filtrar_aprobadas([65, 80, 70, 55, 92])"
+  test_filtrar_aprobadas_minima_personalizada:
+    step_id: filtrar-aprobadas
+    title: "Respeta una calificación mínima personalizada"
+    call: "filtrar_aprobadas([65, 80, 70, 92], minima=80)"
+  test_agregar_bono_con_tope:
+    step_id: agregar-bono
+    title: "Suma el bono sin pasar de 100 ni mutar la lista original"
+    call: "agregar_bono([65, 95, 100], 10)"
+  test_agregar_bono_negativo_con_piso:
+    step_id: agregar-bono
+    title: "No permite calificaciones menores a 0 cuando el ajuste es negativo"
+    call: "agregar_bono([5, 50], -10)"
+  test_top_n_basico_sin_mutar:
+    step_id: top-n
+    title: "Devuelve las N mejores calificaciones de mayor a menor sin mutar"
+    call: "top_n([72, 95, 88, 95, 60], 3)"
+  test_top_n_mayor_que_longitud:
+    step_id: top-n
+    title: "Cuando n supera el tamaño de la lista devuelve todos ordenados"
+    call: "top_n([72, 95], 5)"
+  test_top_n_cero_o_negativo:
+    step_id: top-n
+    title: "Devuelve lista vacía cuando n es cero o negativo"
+    call: "top_n([72, 95, 88], 0)"
 version: "1.0"
 status: active
 author:
