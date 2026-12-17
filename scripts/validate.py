@@ -27,6 +27,15 @@ CANONICAL_PREFIX_BY_TYPE = {
 VALID_LEVELS = {'principiante', 'intermedio', 'avanzado'}
 VALID_STATUSES = {'active', 'draft', 'deprecated'}
 VALID_ROUTE_STATUSES = {'draft', 'published'}
+VALID_ROUTE_PATTERNS = {
+    'linear',
+    'multi-unit',
+    'diagnostic-remedial',
+    'branching',
+    'elective-quota',
+    'profile-adaptive',
+    'hybrid',
+}
 VALID_RULE_MODES = {'all', 'any'}
 VALID_RULE_SCOPES = {'activity', 'user'}
 VALID_RULE_OPERATORS = {'==', '!=', '>', '>=', '<', '<=', 'in', 'not_in'}
@@ -236,34 +245,76 @@ def validate_route(route_path: Path, known_uris: set[str]) -> tuple[list[str], l
         errors.append(f"{route_path}: falta 'title'.")
     if data.get('status') and str(data['status']).lower() not in VALID_ROUTE_STATUSES:
         errors.append(f"{route_path}: 'status' inválido.")
+    if data.get('pattern') and str(data['pattern']).strip().lower() not in VALID_ROUTE_PATTERNS:
+        errors.append(f"{route_path}: 'pattern'='{data['pattern']}' inválido.")
     modules = data.get('modules') or []
     if not modules:
         errors.append(f"{route_path}: falta 'modules' con al menos un módulo.")
         return errors, warnings
 
     tree_uris: set[str] = {str(data.get('uri') or f'/activity/{slug}')}
+
+    def _is_submod(entry: dict[str, Any]) -> bool:
+        return any(k in entry for k in ('modules', 'items', 'children')) or ('name' in entry and not entry.get('uri'))
+
+    def _collect_uris(mod: dict[str, Any], idx: int, parent_prefix: str):
+        mid = _slugify(str(mod.get('id') or f'mod-{idx}'))
+        prefix = f'{parent_prefix}-{mid}'
+        tree_uris.add(str(mod.get('uri') or f'/activity/{prefix}'))
+        if mod.get('children'):
+            for c_idx, entry in enumerate(mod.get('children') or [], start=1):
+                if isinstance(entry, dict):
+                    if _is_submod(entry):
+                        _collect_uris(entry, c_idx, prefix)
+                    elif entry.get('uri'):
+                        tree_uris.add(str(entry['uri']).strip())
+        else:
+            for it in mod.get('items') or []:
+                u = str(it.get('uri') or '').strip()
+                if u:
+                    tree_uris.add(u)
+            for s_idx, sub in enumerate(mod.get('modules') or [], start=1):
+                if isinstance(sub, dict):
+                    _collect_uris(sub, s_idx, prefix)
+
     for idx, m in enumerate(modules, start=1):
-        mid = _slugify(str(m.get('id') or f'mod-{idx}'))
-        tree_uris.add(str(m.get('uri') or f'/activity/{slug}-{mid}'))
-        for it in m.get('items') or []:
-            u = str(it.get('uri') or '').strip()
-            if u:
-                tree_uris.add(u)
+        if isinstance(m, dict):
+            _collect_uris(m, idx, slug)
 
     valid_rule_uris = known_uris | tree_uris
-    for idx, m in enumerate(modules, start=1):
-        mname = m.get('name') or f'mod-{idx}'
-        rollup = str(m.get('rollup_rule') or '').strip()
+
+    def _check_item(it: dict[str, Any], parent_name: str):
+        u = str(it.get('uri') or '').strip()
+        if not u or u not in known_uris:
+            errors.append(f"{route_path} ({parent_name}): actividad '{u}' no encontrada en las colecciones.")
+        if it.get('rules'):
+            _validate_rule(it['rules'], f"{route_path} ({u})", errors, valid_rule_uris)
+
+    def _check_mod(mod: dict[str, Any], idx: int):
+        mname = mod.get('name') or f'mod-{idx}'
+        rollup = str(mod.get('rollup_rule') or '').strip()
         if rollup and not ROLLUP_RE.match(rollup):
             errors.append(f"{route_path} ({mname}): rollup_rule inválida '{rollup}'.")
-        if m.get('rules'):
-            _validate_rule(m['rules'], f"{route_path} ({mname})", errors, valid_rule_uris)
-        for it in m.get('items') or []:
-            u = str(it.get('uri') or '').strip()
-            if not u or u not in known_uris:
-                errors.append(f"{route_path} ({mname}): actividad '{u}' no encontrada en las colecciones.")
-            if it.get('rules'):
-                _validate_rule(it['rules'], f"{route_path} ({u})", errors, valid_rule_uris)
+        if mod.get('rules'):
+            _validate_rule(mod['rules'], f"{route_path} ({mname})", errors, valid_rule_uris)
+        if mod.get('children'):
+            for c_idx, entry in enumerate(mod.get('children') or [], start=1):
+                if isinstance(entry, dict):
+                    if _is_submod(entry):
+                        _check_mod(entry, c_idx)
+                    else:
+                        _check_item(entry, mname)
+        else:
+            for it in mod.get('items') or []:
+                if isinstance(it, dict):
+                    _check_item(it, mname)
+            for s_idx, sub in enumerate(mod.get('modules') or [], start=1):
+                if isinstance(sub, dict):
+                    _check_mod(sub, s_idx)
+
+    for idx, m in enumerate(modules, start=1):
+        if isinstance(m, dict):
+            _check_mod(m, idx)
 
     return errors, warnings
 
