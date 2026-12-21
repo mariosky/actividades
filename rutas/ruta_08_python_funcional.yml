@@ -6,7 +6,7 @@ description: "Prepara la cartelera de un cineclub en Python. Ajusta puntajes sin
 level: intermedio
 lang: python
 locale: es-MX
-status: draft
+status: published
 pattern: linear
 estimated_minutes: 93
 learning_objectives:
