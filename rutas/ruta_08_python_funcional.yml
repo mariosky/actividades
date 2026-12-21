@@ -7,6 +7,14 @@ level: intermedio
 lang: python
 locale: es-MX
 status: draft
+pattern: linear
+estimated_minutes: 93
+learning_objectives:
+  - "Escribir funciones puras sin mutar listas ni depender de estado global."
+  - "Combinar funciones de orden superior (filter, map, sorted) y evaluación perezosa en consultas."
+  - "Construir fábricas de funciones (clausuras) con configuraciones independientes."
+concepts: [funciones-puras, transparencia-referencial, orden-superior, lambda, map, filter, evaluacion-perezosa, clausuras]
+prerequisites: [funciones, listas, tuplas]
 tags: [python, programacion-funcional, funciones-puras, orden-superior, clausuras, ruta]
 author:
   name: José Mario García Valdez
@@ -42,7 +50,8 @@ modules:
         name: "Lectura: Funciones de orden superior y clausuras"
         choice_exit: true
       - uri: /quiz/py-funcional-quiz
-        name: "Quiz: ¿Qué recibe y qué devuelve la función?"
+        name: "Quiz: Funciones puras, orden superior y clausuras"
+        attempt_limit: 3
         choice_exit: false
         rules:
           mode: all

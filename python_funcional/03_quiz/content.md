@@ -1,0 +1,1 @@
+Antes de enviar tus respuestas, sigue cada fragmento de Python paso a paso: verifica si alguna operación modifica la lista original, recuerda que los iteradores de `map` y `filter` se agotan al recorrerse y anota el valor que conserva cada clausura.

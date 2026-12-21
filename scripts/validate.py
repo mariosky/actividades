@@ -174,6 +174,17 @@ def validate_activity(folder: Path) -> tuple[list[str], list[str], dict[str, Any
                 if not isinstance(q, dict) or not q.get('question'):
                     errors.append(f"{yml}: questions[{idx}] inválida.")
                     continue
+                q_content = q.get('content')
+                if q_content is not None:
+                    if not isinstance(q_content, str):
+                        errors.append(f"{yml}: questions[{idx}].content debe ser una cadena Markdown.")
+                    elif len(q_content.strip().splitlines()) > 25:
+                        warnings.append(
+                            f"{yml}: questions[{idx}].content supera 25 líneas; reserva este campo para fragmentos cortos y usa content.md para contexto extenso."
+                        )
+                q_expl = q.get('explanation')
+                if q_expl is not None and not isinstance(q_expl, str):
+                    errors.append(f"{yml}: questions[{idx}].explanation debe ser una cadena.")
                 inter = q.get('interaction')
                 if inter not in VALID_INTERACTIONS:
                     errors.append(f"{yml}: questions[{idx}].interaction='{inter}' inválido.")

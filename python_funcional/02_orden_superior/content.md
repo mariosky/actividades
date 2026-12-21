@@ -67,6 +67,31 @@ print(list(numeros))  # -> []
 
 Aunque el segundo recorrido ya terminó, las cadenas de la lista original siguen disponibles. Para repetir la operación completa se puede crear otro iterador o conservar la lista de resultados desde la primera consulta.
 
+### Evaluación estricta (*eager*) y evaluación perezosa (*lazy*)
+
+El comportamiento de `filter` y `map` responde a una distinción importante en programación funcional. En la **evaluación estricta** (*eager*), todos los componentes de una expresión se evalúan antes de usar el resultado; en la **evaluación no estricta o perezosa** (*lazy*), un término solo se calcula cuando hace falta.
+
+Por defecto, Python evalúa los argumentos y elementos de una lista de forma estricta. Si intentamos construir una lista que contiene `3 / 0`, la expresión falla de inmediato aunque `len` no necesite conocer el valor del tercer elemento:
+
+```python
+# Evaluación estricta: falla al construir la lista aunque len solo necesite su tamaño
+# len([1, 2, 3 / 0])  # -> ZeroDivisionError: division by zero
+```
+
+En cambio, los operadores lógicos `or` y `and` aplican evaluación no estricta (cortocircuito): como el lado izquierdo de `or` ya es `True`, Python nunca evalúa la división entre cero. Algo parecido sucede cuando `map` prepara un iterador: la operación se pospone hasta que alguien solicita cada elemento con `next` o `list`.
+
+```python
+if True or 3 / 0:
+    print("Se evitó evaluar 3 / 0")  # -> Se evitó evaluar 3 / 0
+
+perezoso = map(lambda x: 10 // x, [2, 5, 0])
+print(next(perezoso))  # -> 5
+print(next(perezoso))  # -> 2 (todavía no se evalúa el 0)
+# next(perezoso)       # -> ZeroDivisionError: integer division or modulo by zero
+```
+
+En lenguajes funcionales puramente perezosos como Haskell, esta idea permite incluso definir listas infinitas como `naturales = [0..]` y pedir solo los primeros cinco valores con `take 5 naturales`, sin quedarse atrapado en un ciclo infinito. En Python logramos un efecto equivalente con iteradores (`map`, `filter`) y generadores.
+
 | Expresión | ¿Qué hace con cada elemento? | Resultado inmediato |
 | --- | --- | --- |
 | `filter(acepta, datos)` | Lo conserva si pasa la prueba. | Un iterador |

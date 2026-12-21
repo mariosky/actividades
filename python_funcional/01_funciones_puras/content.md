@@ -107,7 +107,7 @@ La película más antigua queda al principio de `por_anio`. La primera posición
 
 ## 4. Construir un resultado a partir de cada registro
 
-Supongamos que ahora necesitamos una escala de cero a diez. Una **lista por comprensión** permite indicar cómo obtener cada registro nuevo. Al desempacar la tupla podemos referirnos a sus campos por nombre y conservar los que siguen iguales.
+Supongamos que ahora necesitamos una escala de cero a diez. Una **lista por comprensión** permite indicar cómo obtener cada registro nuevo. Al desempaquetar la tupla podemos referirnos a sus campos por nombre y conservar los que siguen iguales.
 
 ```python
 def cambiar_escala(catalogo):

@@ -6,15 +6,15 @@ description: "Pasa funciones como argumentos, combina filter y map y crea funcio
 lang: python
 locale: es-MX
 level: intermedio
-estimated_minutes: 12
-tags: [python, programacion-funcional, orden-superior, lambda, map, filter, clausuras]
-concepts: [orden-superior, lambda, map, filter, clausuras]
+estimated_minutes: 15
+tags: [python, programacion-funcional, orden-superior, lambda, map, filter, evaluacion-perezosa, clausuras]
+concepts: [orden-superior, lambda, map, filter, evaluacion-perezosa, clausuras]
 prerequisites: [funciones, funciones-puras, tuplas]
 learning_objectives:
   - "Distinguir una función del resultado de invocarla."
-  - "Seguir la selección y la transformación de registros en un iterador."
+  - "Diferenciar evaluación estricta (eager) de evaluación perezosa (lazy) al trabajar con iteradores."
   - "Explicar por qué dos clausuras pueden conservar valores distintos."
-version: "1.0"
+version: "1.1"
 status: draft
 author:
   name: José Mario García Valdez
